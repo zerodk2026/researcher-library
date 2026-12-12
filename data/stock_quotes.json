@@ -1,51 +1,51 @@
 {
-  "fetch_time": "2026-12-11 20:36:18",
+  "fetch_time": "2026-12-12 20:09:01",
   "total": 219,
   "skipped_non_stock": [
-    "煤炭（十五五规划）",
-    "FML (Focus Minerals)",
-    "西藏铜矿资源税",
-    "油气",
-    "保险股方法论",
-    "焦煤",
-    "白酒板块",
-    "铜",
-    "半导体存储",
-    "柴油炼化",
-    "投资体系",
-    "实盘月报",
-    "资源品价格框架",
-    "黄金与铜周期",
-    "银行估值方法论",
-    "家电板块",
-    "油运",
-    "煤炭行业",
-    "AI大模型",
-    "银华日利",
-    "破产银行保险股组合",
-    "港股打新",
-    "厄尔尼诺与能源宏观",
-    "城商行",
-    "能源套利",
-    "银行量化选股系统",
-    "创新药",
-    "煤炭板块",
-    "AI资本开支",
-    "铜板块",
     "_研究体系_",
-    "券商板块",
-    "汽车板块",
-    "低估值轮動组合（实盘）",
-    "煤炭行业吨毛利",
-    "电解铝",
-    "300非银金融指数",
+    "白酒板块",
+    "能源套利",
+    "资源品价格框架",
+    "投资体系",
     "多晶硅",
-    "互联网估值框架",
-    "券商估值方法论",
+    "AI资本开支",
+    "保险股方法论",
+    "低估值轮動组合（实盘）",
+    "黄金与铜周期",
+    "银华日利",
     "DeepSeek",
-    "银行股方法论",
+    "创新药",
+    "FML (Focus Minerals)",
+    "银行估值方法论",
+    "互联网估值框架",
+    "油运",
+    "银行量化选股系统",
     "HCC (Warrior Met Coal)",
+    "港股打新",
+    "铜板块",
     "黄金",
+    "铜",
+    "破产银行保险股组合",
+    "实盘月报",
+    "焦煤",
+    "煤炭行业",
+    "券商估值方法论",
+    "厄尔尼诺与能源宏观",
+    "券商板块",
+    "半导体存储",
+    "AI大模型",
+    "煤炭板块",
+    "油气",
+    "煤炭行业吨毛利",
+    "西藏铜矿资源税",
+    "柴油炼化",
+    "银行股方法论",
+    "家电板块",
+    "300非银金融指数",
+    "电解铝",
+    "汽车板块",
+    "城商行",
+    "煤炭（十五五规划）",
     "英伟达",
     "阿里巴巴-W",
     "宏观观点",
@@ -126,7 +126,7 @@
       "change_percent": -1.59,
       "chg_5d": 2.95,
       "chg_20d": -6.14,
-      "chg_ytd": -18.04,
+      "chg_ytd": -17.74,
       "market_name": "上海主板",
       "researchers": [
         "猫大人的FIRE计划",
@@ -152,7 +152,7 @@
       "change_percent": -1.24,
       "chg_5d": -1.45,
       "chg_20d": -1.6,
-      "chg_ytd": -37.73,
+      "chg_ytd": -34.92,
       "market_name": "深圳主板",
       "researchers": [
         "猫大人的FIRE计划"
@@ -166,7 +166,7 @@
       "change_percent": 2.09,
       "chg_5d": 0.64,
       "chg_20d": -13.19,
-      "chg_ytd": -52.63,
+      "chg_ytd": -51.45,
       "market_name": "创业板",
       "researchers": [
         "猫大人的FIRE计划",
@@ -363,7 +363,7 @@
       "change_percent": 2.11,
       "chg_5d": 1.57,
       "chg_20d": -2.29,
-      "chg_ytd": 4.55,
+      "chg_ytd": 5.67,
       "market_name": "上海主板",
       "researchers": [
         "许舒",
@@ -447,8 +447,8 @@
     "富途控股": {
       "code": "usFUTU",
       "name": "富途控股",
-      "price": 88.13,
-      "change_percent": -5.72,
+      "price": 89.38,
+      "change_percent": 1.42,
       "chg_5d": 0,
       "chg_20d": 0,
       "chg_ytd": 0,
@@ -465,7 +465,7 @@
       "change_percent": 0.5,
       "chg_5d": -3.6,
       "chg_20d": -0.58,
-      "chg_ytd": 21.16,
+      "chg_ytd": 21.78,
       "market_name": "上海主板",
       "researchers": [
         "TerryP57"
@@ -511,7 +511,7 @@
       "change_percent": 0.25,
       "chg_5d": 3.77,
       "chg_20d": -3.51,
-      "chg_ytd": -12.43,
+      "chg_ytd": -14.95,
       "market_name": "上海主板",
       "researchers": [
         "油菜君",
@@ -526,7 +526,7 @@
       "change_percent": -1.35,
       "chg_5d": 2.09,
       "chg_20d": -6.18,
-      "chg_ytd": -35.67,
+      "chg_ytd": -34.72,
       "market_name": "深圳主板",
       "researchers": [
         "油菜君",
@@ -543,7 +543,7 @@
       "change_percent": -0.22,
       "chg_5d": -0.11,
       "chg_20d": 0.94,
-      "chg_ytd": -29.12,
+      "chg_ytd": -28.9,
       "market_name": "上海主板",
       "researchers": [
         "油菜君",
@@ -575,7 +575,7 @@
       "change_percent": 0.74,
       "chg_5d": 7.05,
       "chg_20d": 4.91,
-      "chg_ytd": -13.53,
+      "chg_ytd": -18.14,
       "market_name": "上海主板",
       "researchers": [
         "油菜君",
@@ -593,7 +593,7 @@
       "change_percent": 0.0,
       "chg_5d": 1.05,
       "chg_20d": -3.88,
-      "chg_ytd": -23.33,
+      "chg_ytd": -22.6,
       "market_name": "深圳主板",
       "researchers": [
         "油菜君",
@@ -633,7 +633,7 @@
       "change_percent": -1.93,
       "chg_5d": 3.95,
       "chg_20d": 7.49,
-      "chg_ytd": -21.95,
+      "chg_ytd": -22.0,
       "market_name": "深圳主板",
       "researchers": [
         "陈chensir"
@@ -647,7 +647,7 @@
       "change_percent": 0.44,
       "chg_5d": 3.17,
       "chg_20d": -1.3,
-      "chg_ytd": -10.34,
+      "chg_ytd": -8.54,
       "market_name": "上海主板",
       "researchers": [
         "陈chensir"
@@ -661,7 +661,7 @@
       "change_percent": -0.74,
       "chg_5d": -2.79,
       "chg_20d": 2.29,
-      "chg_ytd": 24.25,
+      "chg_ytd": 26.78,
       "market_name": "上海主板",
       "researchers": [
         "陈chensir",
@@ -714,7 +714,7 @@
       "change_percent": -2.49,
       "chg_5d": 2.62,
       "chg_20d": -5.54,
-      "chg_ytd": -51.79,
+      "chg_ytd": -50.86,
       "market_name": "深市主板",
       "researchers": [
         "陈chensir"
@@ -728,7 +728,7 @@
       "change_percent": -3.28,
       "chg_5d": 2.64,
       "chg_20d": -1.85,
-      "chg_ytd": -32.47,
+      "chg_ytd": -31.28,
       "market_name": "上海主板",
       "researchers": [
         "大黄蚬子hgx"
@@ -742,7 +742,7 @@
       "change_percent": -1.03,
       "chg_5d": 1.71,
       "chg_20d": -3.26,
-      "chg_ytd": -35.89,
+      "chg_ytd": -35.72,
       "market_name": "上海主板",
       "researchers": [
         "大黄蚬子hgx",
@@ -758,7 +758,7 @@
       "change_percent": -0.74,
       "chg_5d": -2.56,
       "chg_20d": -2.74,
-      "chg_ytd": 4.12,
+      "chg_ytd": 5.57,
       "market_name": "上海主板",
       "researchers": [
         "大黄蚬子hgx",
@@ -773,7 +773,7 @@
       "change_percent": -6.45,
       "chg_5d": 1.95,
       "chg_20d": -8.49,
-      "chg_ytd": -49.95,
+      "chg_ytd": -49.53,
       "market_name": "深圳主板",
       "researchers": [
         "大黄蚬子hgx",
@@ -788,7 +788,7 @@
       "change_percent": -0.91,
       "chg_5d": 0.93,
       "chg_20d": 0.93,
-      "chg_ytd": -21.43,
+      "chg_ytd": -22.97,
       "market_name": "深圳主板",
       "researchers": [
         "大黄蚬子hgx"
@@ -802,7 +802,7 @@
       "change_percent": -0.28,
       "chg_5d": 0.43,
       "chg_20d": -0.57,
-      "chg_ytd": -7.37,
+      "chg_ytd": -6.63,
       "market_name": "上海主板",
       "researchers": [
         "大黄蚬子hgx"
@@ -816,7 +816,7 @@
       "change_percent": -1.93,
       "chg_5d": 3.95,
       "chg_20d": 7.49,
-      "chg_ytd": -21.95,
+      "chg_ytd": -22.0,
       "market_name": "深圳主板",
       "researchers": [
         "大黄蚬子hgx",
@@ -875,7 +875,7 @@
       "change_percent": 6.0,
       "chg_5d": 24.09,
       "chg_20d": 17.44,
-      "chg_ytd": 8.09,
+      "chg_ytd": 9.02,
       "market_name": "上海主板",
       "researchers": [
         "贪心和不甘心"
@@ -889,7 +889,7 @@
       "change_percent": 1.86,
       "chg_5d": 5.32,
       "chg_20d": -4.18,
-      "chg_ytd": 8.34,
+      "chg_ytd": 10.13,
       "market_name": "创业板",
       "researchers": [
         "贪心和不甘心"
@@ -945,7 +945,7 @@
       "change_percent": 2.56,
       "chg_5d": 4.11,
       "chg_20d": -1.23,
-      "chg_ytd": -40.4,
+      "chg_ytd": -48.45,
       "market_name": "上海主板",
       "researchers": [
         "山湖水"
@@ -959,7 +959,7 @@
       "change_percent": -1.02,
       "chg_5d": 0.89,
       "chg_20d": 5.91,
-      "chg_ytd": 25.18,
+      "chg_ytd": 25.41,
       "market_name": "上海主板",
       "researchers": [
         "山湖水"
@@ -973,7 +973,7 @@
       "change_percent": 2.17,
       "chg_5d": 1.34,
       "chg_20d": 2.31,
-      "chg_ytd": -16.42,
+      "chg_ytd": -17.33,
       "market_name": "深圳主板",
       "researchers": [
         "山湖水"
@@ -987,7 +987,7 @@
       "change_percent": 0.27,
       "chg_5d": -1.18,
       "chg_20d": -2.95,
-      "chg_ytd": -10.32,
+      "chg_ytd": -11.16,
       "market_name": "上海主板",
       "researchers": [
         "山湖水",
@@ -1012,8 +1012,8 @@
     "新氧": {
       "code": "usSY",
       "name": "新氧",
-      "price": 1.97,
-      "change_percent": -1.5,
+      "price": 2.15,
+      "change_percent": 9.14,
       "chg_5d": 0,
       "chg_20d": 0,
       "chg_ytd": 0,
@@ -1030,7 +1030,7 @@
       "change_percent": 1.51,
       "chg_5d": 1.27,
       "chg_20d": 11.61,
-      "chg_ytd": 9.82,
+      "chg_ytd": 10.85,
       "market_name": "创业板",
       "researchers": [
         "韭菲特"
@@ -1089,7 +1089,7 @@
       "change_percent": -0.97,
       "chg_5d": 2.65,
       "chg_20d": -6.58,
-      "chg_ytd": -14.09,
+      "chg_ytd": -13.56,
       "market_name": "上海主板",
       "researchers": [
         "飞翔芸"
@@ -1103,7 +1103,7 @@
       "change_percent": -0.41,
       "chg_5d": 9.13,
       "chg_20d": -4.91,
-      "chg_ytd": -34.81,
+      "chg_ytd": -34.46,
       "market_name": "上海主板",
       "researchers": [
         "飞翔芸",
@@ -1118,7 +1118,7 @@
       "change_percent": -0.19,
       "chg_5d": 11.17,
       "chg_20d": -2.82,
-      "chg_ytd": -12.81,
+      "chg_ytd": -11.42,
       "market_name": "上海主板",
       "researchers": [
         "飞翔芸"
@@ -1132,7 +1132,7 @@
       "change_percent": 1.21,
       "chg_5d": 6.33,
       "chg_20d": 6.33,
-      "chg_ytd": -4.8,
+      "chg_ytd": -4.99,
       "market_name": "深圳主板",
       "researchers": [
         "飞翔芸"
@@ -1146,7 +1146,7 @@
       "change_percent": -3.8,
       "chg_5d": -5.8,
       "chg_20d": -11.21,
-      "chg_ytd": -54.39,
+      "chg_ytd": -55.15,
       "market_name": "上海主板",
       "researchers": [
         "飞翔芸",
@@ -1162,7 +1162,7 @@
       "change_percent": 0.0,
       "chg_5d": 9.87,
       "chg_20d": 3.03,
-      "chg_ytd": 0.33,
+      "chg_ytd": 2.86,
       "market_name": "深圳主板",
       "researchers": [
         "飞翔芸"
@@ -1176,7 +1176,7 @@
       "change_percent": -0.13,
       "chg_5d": 4.33,
       "chg_20d": 2.53,
-      "chg_ytd": -5.9,
+      "chg_ytd": -4.76,
       "market_name": "上海主板",
       "researchers": [
         "飞翔芸"
@@ -1190,7 +1190,7 @@
       "change_percent": 0.77,
       "chg_5d": -5.28,
       "chg_20d": -10.61,
-      "chg_ytd": -65.81,
+      "chg_ytd": -66.63,
       "market_name": "创业板",
       "researchers": [
         "飞翔芸",
@@ -1199,6 +1199,21 @@
       ],
       "tracked_name": "中际旭创"
     },
+    "山东黄金": {
+      "code": "sh600547",
+      "name": "山东黄金",
+      "price": 24.28,
+      "change_percent": -3.99,
+      "chg_5d": 2.1,
+      "chg_20d": -0.53,
+      "chg_ytd": -16.33,
+      "market_name": "上海主板",
+      "researchers": [
+        "飞翔芸",
+        "愤怒的龙卷风"
+      ],
+      "tracked_name": "山东黄金"
+    },
     "青岛港": {
       "code": "sh601298",
       "name": "青岛港",
@@ -1206,7 +1221,7 @@
       "change_percent": 0.88,
       "chg_5d": -0.58,
       "chg_20d": 6.52,
-      "chg_ytd": 13.69,
+      "chg_ytd": 13.44,
       "market_name": "上海主板",
       "researchers": [
         "挚爱子洲"
@@ -1220,7 +1235,7 @@
       "change_percent": -2.07,
       "chg_5d": 1.33,
       "chg_20d": -8.0,
-      "chg_ytd": -31.96,
+      "chg_ytd": -32.1,
       "market_name": "深圳主板",
       "researchers": [
         "挚爱子洲",
@@ -1236,7 +1251,7 @@
       "change_percent": 0.68,
       "chg_5d": 7.97,
       "chg_20d": 9.01,
-      "chg_ytd": 17.77,
+      "chg_ytd": 13.59,
       "market_name": "上海主板",
       "researchers": [
         "挚爱子洲",
@@ -1254,7 +1269,7 @@
       "change_percent": -4.01,
       "chg_5d": -0.12,
       "chg_20d": -6.74,
-      "chg_ytd": -16.79,
+      "chg_ytd": -14.82,
       "market_name": "深圳主板",
       "researchers": [
         "挚爱子洲",
@@ -1269,7 +1284,7 @@
       "change_percent": 0.09,
       "chg_5d": 0.78,
       "chg_20d": -0.98,
-      "chg_ytd": 12.44,
+      "chg_ytd": 13.67,
       "market_name": "上海主板",
       "researchers": [
         "挚爱子洲",
@@ -1284,7 +1299,7 @@
       "change_percent": -0.04,
       "chg_5d": -0.27,
       "chg_20d": 2.19,
-      "chg_ytd": 7.11,
+      "chg_ytd": 8.06,
       "market_name": "上海主板",
       "researchers": [
         "挚爱子洲",
@@ -1302,7 +1317,7 @@
       "change_percent": 0.09,
       "chg_5d": 7.16,
       "chg_20d": -5.27,
-      "chg_ytd": -14.24,
+      "chg_ytd": -19.79,
       "market_name": "上交所",
       "researchers": [
         "挚爱子洲",
@@ -1317,7 +1332,7 @@
       "change_percent": 2.06,
       "chg_5d": 1.57,
       "chg_20d": 0.88,
-      "chg_ytd": 10.2,
+      "chg_ytd": 8.36,
       "market_name": "上海主板",
       "researchers": [
         "挚爱子洲",
@@ -1335,7 +1350,7 @@
       "change_percent": -0.88,
       "chg_5d": 0.0,
       "chg_20d": -3.01,
-      "chg_ytd": -29.86,
+      "chg_ytd": -29.64,
       "market_name": "上海主板",
       "researchers": [
         "闯关东了吧"
@@ -1349,7 +1364,7 @@
       "change_percent": -1.24,
       "chg_5d": 2.32,
       "chg_20d": -9.36,
-      "chg_ytd": -34.38,
+      "chg_ytd": -33.5,
       "market_name": "深圳主板",
       "researchers": [
         "闯关东了吧",
@@ -1364,7 +1379,7 @@
       "change_percent": -1.3,
       "chg_5d": 2.24,
       "chg_20d": -11.09,
-      "chg_ytd": -39.31,
+      "chg_ytd": -38.66,
       "market_name": "上海主板",
       "researchers": [
         "闯关东了吧",
@@ -1379,7 +1394,7 @@
       "change_percent": 0.0,
       "chg_5d": 1.86,
       "chg_20d": -8.19,
-      "chg_ytd": -23.54,
+      "chg_ytd": -25.51,
       "market_name": "上海主板",
       "researchers": [
         "闯关东了吧",
@@ -1422,7 +1437,7 @@
       "change_percent": -0.89,
       "chg_5d": 5.94,
       "chg_20d": 9.16,
-      "chg_ytd": 10.58,
+      "chg_ytd": 8.42,
       "market_name": "深圳主板",
       "researchers": [
         "反向研究"
@@ -1436,7 +1451,7 @@
       "change_percent": -3.86,
       "chg_5d": -3.91,
       "chg_20d": 0.15,
-      "chg_ytd": -40.5,
+      "chg_ytd": -42.13,
       "market_name": "上海主板",
       "researchers": [
         "反向研究"
@@ -1480,7 +1495,7 @@
       "change_percent": 0.57,
       "chg_5d": -0.27,
       "chg_20d": 3.6,
-      "chg_ytd": 19.49,
+      "chg_ytd": 19.87,
       "market_name": "深圳主板",
       "researchers": [
         "夏至1987",
@@ -1510,7 +1525,7 @@
       "change_percent": 0.64,
       "chg_5d": -2.78,
       "chg_20d": 1.24,
-      "chg_ytd": 49.83,
+      "chg_ytd": 51.54,
       "market_name": "上海主板",
       "researchers": [
         "夏至1987",
@@ -1525,7 +1540,7 @@
       "change_percent": 0.08,
       "chg_5d": -0.74,
       "chg_20d": 0.25,
-      "chg_ytd": 16.11,
+      "chg_ytd": 17.46,
       "market_name": "深圳主板",
       "researchers": [
         "夏至1987",
@@ -1540,7 +1555,7 @@
       "change_percent": 4.72,
       "chg_5d": 15.01,
       "chg_20d": 32.53,
-      "chg_ytd": 62.18,
+      "chg_ytd": 65.63,
       "market_name": "上海主板",
       "researchers": [
         "夏至1987"
@@ -1569,7 +1584,7 @@
       "change_percent": -1.84,
       "chg_5d": 6.85,
       "chg_20d": 13.88,
-      "chg_ytd": 8.29,
+      "chg_ytd": 9.24,
       "market_name": "深圳主板",
       "researchers": [
         "夏至1987",
@@ -1584,7 +1599,7 @@
       "change_percent": 0.11,
       "chg_5d": 1.05,
       "chg_20d": 3.89,
-      "chg_ytd": 17.25,
+      "chg_ytd": 18.54,
       "market_name": "深圳主板",
       "researchers": [
         "夏至1987",
@@ -1601,7 +1616,7 @@
       "change_percent": -0.3,
       "chg_5d": -0.3,
       "chg_20d": 3.06,
-      "chg_ytd": 25.09,
+      "chg_ytd": 25.79,
       "market_name": "深圳主板",
       "researchers": [
         "夏至1987",
@@ -1617,7 +1632,7 @@
       "change_percent": 1.48,
       "chg_5d": -0.15,
       "chg_20d": -0.15,
-      "chg_ytd": 12.83,
+      "chg_ytd": 14.34,
       "market_name": "上海主板",
       "researchers": [
         "夏至1987",
@@ -1634,7 +1649,7 @@
       "change_percent": 1.01,
       "chg_5d": 1.36,
       "chg_20d": -0.33,
-      "chg_ytd": 6.79,
+      "chg_ytd": 7.17,
       "market_name": "深圳主板",
       "researchers": [
         "夏至1987"
@@ -1648,7 +1663,7 @@
       "change_percent": -0.81,
       "chg_5d": 0.62,
       "chg_20d": -3.16,
-      "chg_ytd": -8.87,
+      "chg_ytd": -7.76,
       "market_name": "深圳主板",
       "researchers": [
         "夏至1987"
@@ -1662,7 +1677,7 @@
       "change_percent": -2.0,
       "chg_5d": 2.66,
       "chg_20d": 0.96,
-      "chg_ytd": 15.93,
+      "chg_ytd": 15.66,
       "market_name": "深圳主板",
       "researchers": [
         "夏至1987"
@@ -1676,7 +1691,7 @@
       "change_percent": -0.45,
       "chg_5d": -0.11,
       "chg_20d": 2.0,
-      "chg_ytd": 15.44,
+      "chg_ytd": 17.1,
       "market_name": "上海主板",
       "researchers": [
         "夏至1987",
@@ -1721,7 +1736,7 @@
       "change_percent": -2.05,
       "chg_5d": 0.41,
       "chg_20d": -1.79,
-      "chg_ytd": -39.27,
+      "chg_ytd": -38.64,
       "market_name": "深圳主板",
       "researchers": [
         "做人要厚道"
@@ -1767,7 +1782,7 @@
       "change_percent": 0.17,
       "chg_5d": 7.26,
       "chg_20d": -0.43,
-      "chg_ytd": -7.67,
+      "chg_ytd": -4.73,
       "market_name": "上海主板",
       "researchers": [
         "做人要厚道",
@@ -1826,7 +1841,7 @@
       "change_percent": -0.36,
       "chg_5d": 11.81,
       "chg_20d": 7.1,
-      "chg_ytd": -14.84,
+      "chg_ytd": -18.0,
       "market_name": "上海主板",
       "researchers": [
         "止疼片"
@@ -1840,7 +1855,7 @@
       "change_percent": -1.92,
       "chg_5d": 0.87,
       "chg_20d": 4.84,
-      "chg_ytd": 0.22,
+      "chg_ytd": 1.65,
       "market_name": "上海主板",
       "researchers": [
         "止疼片"
@@ -1854,7 +1869,7 @@
       "change_percent": -1.87,
       "chg_5d": 1.55,
       "chg_20d": -2.69,
-      "chg_ytd": -12.21,
+      "chg_ytd": -11.05,
       "market_name": "上海主板",
       "researchers": [
         "止疼片"
@@ -1868,7 +1883,7 @@
       "change_percent": -2.57,
       "chg_5d": 4.16,
       "chg_20d": 1.24,
-      "chg_ytd": 3.32,
+      "chg_ytd": 5.57,
       "market_name": "上海主板",
       "researchers": [
         "止疼片",
@@ -1884,7 +1899,7 @@
       "change_percent": -0.87,
       "chg_5d": 3.0,
       "chg_20d": 0.29,
-      "chg_ytd": -25.43,
+      "chg_ytd": -22.4,
       "market_name": "上交所",
       "researchers": [
         "止疼片"
@@ -1898,7 +1913,7 @@
       "change_percent": -2.3,
       "chg_5d": 2.8,
       "chg_20d": 1.29,
-      "chg_ytd": -6.92,
+      "chg_ytd": -4.0,
       "market_name": "上海主板",
       "researchers": [
         "止疼片",
@@ -1942,8 +1957,8 @@
     "拼多多": {
       "code": "usPDD",
       "name": "拼多多",
-      "price": 87.46,
-      "change_percent": -1.86,
+      "price": 91.52,
+      "change_percent": 4.64,
       "chg_5d": 0,
       "chg_20d": 0,
       "chg_ytd": 0,
@@ -1974,8 +1989,8 @@
     "Unity": {
       "code": "usU",
       "name": "Unity Software Inc.",
-      "price": 52.49,
-      "change_percent": -3.07,
+      "price": 52.69,
+      "change_percent": 0.38,
       "chg_5d": 0,
       "chg_20d": 0,
       "chg_ytd": 0,
@@ -2020,7 +2035,7 @@
       "change_percent": 1.51,
       "chg_5d": -2.09,
       "chg_20d": -0.53,
-      "chg_ytd": 5.94,
+      "chg_ytd": 6.0,
       "market_name": "深圳主板",
       "researchers": [
         "山行",
@@ -2036,7 +2051,7 @@
       "change_percent": -0.89,
       "chg_5d": 7.02,
       "chg_20d": 3.88,
-      "chg_ytd": -12.09,
+      "chg_ytd": -10.16,
       "market_name": "深圳主板",
       "researchers": [
         "修身德真"
@@ -2050,7 +2065,7 @@
       "change_percent": -1.3,
       "chg_5d": 4.33,
       "chg_20d": 1.34,
-      "chg_ytd": -4.42,
+      "chg_ytd": -2.66,
       "market_name": "上海主板",
       "researchers": [
         "修身德真"
@@ -2121,7 +2136,7 @@
       "change_percent": -2.06,
       "chg_5d": 4.23,
       "chg_20d": 5.76,
-      "chg_ytd": -3.01,
+      "chg_ytd": -2.71,
       "market_name": "深圳主板",
       "researchers": [
         "STH"
@@ -2149,7 +2164,7 @@
       "change_percent": -1.85,
       "chg_5d": 5.98,
       "chg_20d": 2.57,
-      "chg_ytd": -35.91,
+      "chg_ytd": -36.17,
       "market_name": "上海主板",
       "researchers": [
         "自然而然vieq"
@@ -2187,11 +2202,11 @@
     "AMR (Alpha Metallurgical)": {
       "code": "usAMR",
       "name": "Alpha Metallurgical Resources, Inc.",
-      "price": 129.55,
-      "change_percent": -5.43,
-      "chg_5d": 2030.76,
-      "chg_20d": 2030.76,
-      "chg_ytd": -3.39,
+      "price": 130.61,
+      "change_percent": 0.82,
+      "chg_5d": 2048.19,
+      "chg_20d": 2048.19,
+      "chg_ytd": 1.51,
       "market_name": "美股",
       "researchers": [
         "亲爱的阿兰"
@@ -2205,7 +2220,7 @@
       "change_percent": 0.16,
       "chg_5d": 5.42,
       "chg_20d": 7.29,
-      "chg_ytd": 6.56,
+      "chg_ytd": 9.33,
       "market_name": "上海主板",
       "researchers": [
         "亲爱的阿兰"
@@ -2219,7 +2234,7 @@
       "change_percent": -0.6,
       "chg_5d": 8.54,
       "chg_20d": 18.46,
-      "chg_ytd": -13.93,
+      "chg_ytd": -14.48,
       "market_name": "上海主板",
       "researchers": [
         "亲爱的阿兰"
@@ -2233,7 +2248,7 @@
       "change_percent": -1.0,
       "chg_5d": 5.14,
       "chg_20d": 3.46,
-      "chg_ytd": 46.48,
+      "chg_ytd": 46.15,
       "market_name": "上海主板",
       "researchers": [
         "亲爱的阿兰"
@@ -2243,8 +2258,8 @@
     "Veeva Systems": {
       "code": "usVEEV",
       "name": "Veeva Systems Inc.",
-      "price": 270.39,
-      "change_percent": -2.11,
+      "price": 264.62,
+      "change_percent": -2.13,
       "chg_5d": 0,
       "chg_20d": 0,
       "chg_ytd": 0,
@@ -2261,7 +2276,7 @@
       "change_percent": -0.99,
       "chg_5d": -3.21,
       "chg_20d": -2.66,
-      "chg_ytd": 18.35,
+      "chg_ytd": 18.47,
       "market_name": "上海主板",
       "researchers": [
         "亲爱的阿兰",
@@ -2277,7 +2292,7 @@
       "change_percent": -0.86,
       "chg_5d": 0.82,
       "chg_20d": 1.75,
-      "chg_ytd": -6.06,
+      "chg_ytd": -5.05,
       "market_name": "上海主板",
       "researchers": [
         "润哥"
@@ -2291,7 +2306,7 @@
       "change_percent": 1.01,
       "chg_5d": 5.73,
       "chg_20d": -4.1,
-      "chg_ytd": -35.86,
+      "chg_ytd": -34.15,
       "market_name": "上海主板",
       "researchers": [
         "润哥"
@@ -2319,7 +2334,7 @@
       "change_percent": 1.12,
       "chg_5d": -1.64,
       "chg_20d": 2.44,
-      "chg_ytd": 13.23,
+      "chg_ytd": 13.31,
       "market_name": "上海主板",
       "researchers": [
         "超级鹿鼎公",
@@ -2334,7 +2349,7 @@
       "change_percent": -2.26,
       "chg_5d": -1.87,
       "chg_20d": -13.63,
-      "chg_ytd": -31.41,
+      "chg_ytd": -30.31,
       "market_name": "深圳主板",
       "researchers": [
         "超级鹿鼎公",
@@ -2349,7 +2364,7 @@
       "change_percent": -2.3,
       "chg_5d": -0.34,
       "chg_20d": -13.11,
-      "chg_ytd": -32.08,
+      "chg_ytd": -31.73,
       "market_name": "深圳主板",
       "researchers": [
         "超级鹿鼎公",
@@ -2365,7 +2380,7 @@
       "change_percent": -0.66,
       "chg_5d": 3.18,
       "chg_20d": 3.23,
-      "chg_ytd": -12.74,
+      "chg_ytd": -12.92,
       "market_name": "上海主板",
       "researchers": [
         "超级鹿鼎公"
@@ -2379,7 +2394,7 @@
       "change_percent": -1.11,
       "chg_5d": 2.69,
       "chg_20d": -1.93,
-      "chg_ytd": -21.77,
+      "chg_ytd": -23.89,
       "market_name": "上海主板",
       "researchers": [
         "超级鹿鼎公",
@@ -2394,7 +2409,7 @@
       "change_percent": 1.83,
       "chg_5d": 10.21,
       "chg_20d": 4.22,
-      "chg_ytd": -20.88,
+      "chg_ytd": -25.43,
       "market_name": "上交所",
       "researchers": [
         "超级鹿鼎公"
@@ -2404,8 +2419,8 @@
     "腾讯音乐（TME）": {
       "code": "usTME",
       "name": "腾讯音乐",
-      "price": 10.32,
-      "change_percent": 0.98,
+      "price": 10.59,
+      "change_percent": 2.62,
       "chg_5d": 0,
       "chg_20d": 0,
       "chg_ytd": 0,
@@ -2521,7 +2536,7 @@
       "change_percent": -0.64,
       "chg_5d": 1.52,
       "chg_20d": 1.52,
-      "chg_ytd": 2.22,
+      "chg_ytd": 4.97,
       "market_name": "上海主板",
       "researchers": [
         "巍巍昆仑侠"
@@ -2549,7 +2564,7 @@
       "change_percent": 1.14,
       "chg_5d": 1.68,
       "chg_20d": 4.29,
-      "chg_ytd": 29.87,
+      "chg_ytd": 32.97,
       "market_name": "创业板",
       "researchers": [
         "巍巍昆仑侠"
@@ -2563,7 +2578,7 @@
       "change_percent": 1.08,
       "chg_5d": 1.92,
       "chg_20d": 7.44,
-      "chg_ytd": 20.85,
+      "chg_ytd": 23.26,
       "market_name": "上海主板",
       "researchers": [
         "巍巍昆仑侠",
@@ -2580,7 +2595,7 @@
       "change_percent": 1.07,
       "chg_5d": 6.19,
       "chg_20d": 3.1,
-      "chg_ytd": 6.79,
+      "chg_ytd": 7.81,
       "market_name": "深圳主板",
       "researchers": [
         "巍巍昆仑侠",
@@ -2595,7 +2610,7 @@
       "change_percent": -0.76,
       "chg_5d": 0.93,
       "chg_20d": -2.54,
-      "chg_ytd": -6.32,
+      "chg_ytd": -10.44,
       "market_name": "上海主板",
       "researchers": [
         "静安一朵花"
@@ -2609,7 +2624,7 @@
       "change_percent": -0.73,
       "chg_5d": -2.03,
       "chg_20d": -14.05,
-      "chg_ytd": -19.77,
+      "chg_ytd": -18.85,
       "market_name": "深圳主板",
       "researchers": [
         "静安一朵花"
@@ -2623,7 +2638,7 @@
       "change_percent": 0.0,
       "chg_5d": 6.12,
       "chg_20d": 8.21,
-      "chg_ytd": -2.54,
+      "chg_ytd": -2.2,
       "market_name": "上海主板",
       "researchers": [
         "静安一朵花"
@@ -2637,7 +2652,7 @@
       "change_percent": 0.12,
       "chg_5d": 5.31,
       "chg_20d": 16.49,
-      "chg_ytd": 9.89,
+      "chg_ytd": 10.91,
       "market_name": "上海主板",
       "researchers": [
         "静安一朵花"
@@ -2651,7 +2666,7 @@
       "change_percent": 0.32,
       "chg_5d": 0.64,
       "chg_20d": -1.88,
-      "chg_ytd": -0.29,
+      "chg_ytd": 1.62,
       "market_name": "上海主板",
       "researchers": [
         "静安一朵花",
@@ -2666,7 +2681,7 @@
       "change_percent": 1.14,
       "chg_5d": 6.52,
       "chg_20d": -0.91,
-      "chg_ytd": -15.74,
+      "chg_ytd": -14.93,
       "market_name": "A股",
       "researchers": [
         "静安一朵花"
@@ -2680,7 +2695,7 @@
       "change_percent": -3.68,
       "chg_5d": -3.81,
       "chg_20d": -6.58,
-      "chg_ytd": -14.98,
+      "chg_ytd": -16.77,
       "market_name": "上海主板",
       "researchers": [
         "静安一朵花"
@@ -2708,7 +2723,7 @@
       "change_percent": -0.09,
       "chg_5d": -0.19,
       "chg_20d": -5.85,
-      "chg_ytd": -6.92,
+      "chg_ytd": -9.45,
       "market_name": "上海主板",
       "researchers": [
         "静安一朵花"
@@ -2722,7 +2737,7 @@
       "change_percent": -0.05,
       "chg_5d": 3.18,
       "chg_20d": -2.3,
-      "chg_ytd": -19.56,
+      "chg_ytd": -20.02,
       "market_name": "深圳主板",
       "researchers": [
         "金哥777",
@@ -2737,7 +2752,7 @@
       "change_percent": -2.06,
       "chg_5d": 4.01,
       "chg_20d": -2.87,
-      "chg_ytd": -21.92,
+      "chg_ytd": -19.6,
       "market_name": "上海主板",
       "researchers": [
         "金哥777",
@@ -2808,7 +2823,7 @@
       "change_percent": 0.81,
       "chg_5d": -0.65,
       "chg_20d": 3.55,
-      "chg_ytd": 22.03,
+      "chg_ytd": 23.46,
       "market_name": "上海主板",
       "researchers": [
         "摸索fhy",
@@ -2823,7 +2838,7 @@
       "change_percent": -0.8,
       "chg_5d": -1.32,
       "chg_20d": 1.74,
-      "chg_ytd": 17.65,
+      "chg_ytd": 18.04,
       "market_name": "上海主板",
       "researchers": [
         "摸索fhy",
@@ -2838,7 +2853,7 @@
       "change_percent": 0.6,
       "chg_5d": 0.53,
       "chg_20d": 7.3,
-      "chg_ytd": 25.07,
+      "chg_ytd": 26.25,
       "market_name": "上海主板",
       "researchers": [
         "摸索fhy"
@@ -2852,7 +2867,7 @@
       "change_percent": -1.85,
       "chg_5d": -0.18,
       "chg_20d": -0.47,
-      "chg_ytd": -5.77,
+      "chg_ytd": -7.87,
       "market_name": "上海主板",
       "researchers": [
         "摸索fhy"
@@ -2866,7 +2881,7 @@
       "change_percent": -1.48,
       "chg_5d": -0.11,
       "chg_20d": 10.83,
-      "chg_ytd": 29.49,
+      "chg_ytd": 31.68,
       "market_name": "上海主板",
       "researchers": [
         "摸索fhy"
@@ -2880,7 +2895,7 @@
       "change_percent": 0.0,
       "chg_5d": 0.23,
       "chg_20d": -3.89,
-      "chg_ytd": 6.87,
+      "chg_ytd": 7.33,
       "market_name": "上海主板",
       "researchers": [
         "摸索fhy"
@@ -2894,7 +2909,7 @@
       "change_percent": 0.27,
       "chg_5d": 0.54,
       "chg_20d": -3.9,
-      "chg_ytd": 6.63,
+      "chg_ytd": 8.19,
       "market_name": "上海主板",
       "researchers": [
         "摸索fhy"
@@ -2908,7 +2923,7 @@
       "change_percent": 0.31,
       "chg_5d": 0.31,
       "chg_20d": 2.87,
-      "chg_ytd": 22.56,
+      "chg_ytd": 23.97,
       "market_name": "A股",
       "researchers": [
         "摸索fhy"
@@ -2936,7 +2951,7 @@
       "change_percent": -3.11,
       "chg_5d": -8.0,
       "chg_20d": -3.38,
-      "chg_ytd": -44.97,
+      "chg_ytd": -46.96,
       "market_name": "科创板",
       "researchers": [
         "摸索fhy"
@@ -2964,7 +2979,7 @@
       "change_percent": -1.99,
       "chg_5d": -6.58,
       "chg_20d": -10.54,
-      "chg_ytd": -40.14,
+      "chg_ytd": -38.74,
       "market_name": "深圳主板",
       "researchers": [
         "愤怒的龙卷风"
@@ -2978,7 +2993,7 @@
       "change_percent": -3.78,
       "chg_5d": 6.17,
       "chg_20d": -3.33,
-      "chg_ytd": -16.57,
+      "chg_ytd": -17.5,
       "market_name": "上海主板",
       "researchers": [
         "愤怒的龙卷风"
@@ -2992,7 +3007,7 @@
       "change_percent": -1.34,
       "chg_5d": 1.86,
       "chg_20d": -5.84,
-      "chg_ytd": -38.41,
+      "chg_ytd": -36.5,
       "market_name": "上海主板",
       "researchers": [
         "愤怒的龙卷风"
@@ -3006,7 +3021,7 @@
       "change_percent": -1.07,
       "chg_5d": 2.98,
       "chg_20d": -7.09,
-      "chg_ytd": -45.44,
+      "chg_ytd": -45.27,
       "market_name": "深圳主板",
       "researchers": [
         "愤怒的龙卷风"
@@ -3048,7 +3063,7 @@
       "change_percent": -0.57,
       "chg_5d": -2.99,
       "chg_20d": -3.85,
-      "chg_ytd": 61.89,
+      "chg_ytd": 67.47,
       "market_name": "深圳主板",
       "researchers": [
         "愤怒的龙卷风"
@@ -3062,26 +3077,12 @@
       "change_percent": -2.15,
       "chg_5d": 2.11,
       "chg_20d": -2.64,
-      "chg_ytd": -31.22,
+      "chg_ytd": -31.28,
       "market_name": "上海主板",
       "researchers": [
         "愤怒的龙卷风"
       ],
       "tracked_name": "中国铝业"
-    },
-    "山东黄金": {
-      "code": "sh600547",
-      "name": "山东黄金",
-      "price": 24.28,
-      "change_percent": -3.99,
-      "chg_5d": 2.1,
-      "chg_20d": -0.53,
-      "chg_ytd": -16.04,
-      "market_name": "上海主板",
-      "researchers": [
-        "愤怒的龙卷风"
-      ],
-      "tracked_name": "山东黄金"
     },
     "金安国纪": {
       "code": "sz002636",
@@ -3090,7 +3091,7 @@
       "change_percent": -2.8,
       "chg_5d": -7.06,
       "chg_20d": -18.02,
-      "chg_ytd": -2.95,
+      "chg_ytd": -2.02,
       "market_name": "深圳主板",
       "researchers": [
         "愤怒的龙卷风"
@@ -3104,7 +3105,7 @@
       "change_percent": -1.47,
       "chg_5d": -10.44,
       "chg_20d": -7.78,
-      "chg_ytd": -53.37,
+      "chg_ytd": -53.4,
       "market_name": "上海主板",
       "researchers": [
         "愤怒的龙卷风"
@@ -3118,7 +3119,7 @@
       "change_percent": 3.02,
       "chg_5d": 9.36,
       "chg_20d": -7.78,
-      "chg_ytd": -29.05,
+      "chg_ytd": -31.26,
       "market_name": "深圳主板",
       "researchers": [
         "愤怒的龙卷风"
@@ -3132,7 +3133,7 @@
       "change_percent": -0.41,
       "chg_5d": 0.8,
       "chg_20d": 5.55,
-      "chg_ytd": -24.9,
+      "chg_ytd": -21.9,
       "market_name": "上海主板",
       "researchers": [
         "愤怒的龙卷风"
@@ -3146,7 +3147,7 @@
       "change_percent": -1.1,
       "chg_5d": 7.43,
       "chg_20d": 6.79,
-      "chg_ytd": -30.64,
+      "chg_ytd": -28.52,
       "market_name": "深圳主板",
       "researchers": [
         "愤怒的龙卷风"
@@ -3160,7 +3161,7 @@
       "change_percent": -1.38,
       "chg_5d": 1.88,
       "chg_20d": 7.54,
-      "chg_ytd": -36.75,
+      "chg_ytd": -36.18,
       "market_name": "上海主板",
       "researchers": [
         "愤怒的龙卷风"
@@ -3174,7 +3175,7 @@
       "change_percent": 6.71,
       "chg_5d": 5.81,
       "chg_20d": 40.82,
-      "chg_ytd": 319.96,
+      "chg_ytd": 323.73,
       "market_name": "深圳主板",
       "researchers": [
         "愤怒的龙卷风"
@@ -3202,7 +3203,7 @@
       "change_percent": -5.57,
       "chg_5d": 7.44,
       "chg_20d": 11.4,
-      "chg_ytd": 17.12,
+      "chg_ytd": 17.19,
       "market_name": "上海主板",
       "researchers": [
         "愤怒的龙卷风"
@@ -3216,7 +3217,7 @@
       "change_percent": 0.55,
       "chg_5d": 6.24,
       "chg_20d": 9.43,
-      "chg_ytd": 24.85,
+      "chg_ytd": 27.09,
       "market_name": "深圳主板",
       "researchers": [
         "终身黑白"
@@ -3230,7 +3231,7 @@
       "change_percent": -1.58,
       "chg_5d": 5.58,
       "chg_20d": -3.01,
-      "chg_ytd": -3.72,
+      "chg_ytd": -3.79,
       "market_name": "创业板",
       "researchers": [
         "终身黑白"
@@ -3244,7 +3245,7 @@
       "change_percent": 5.34,
       "chg_5d": 6.71,
       "chg_20d": 12.39,
-      "chg_ytd": 18.55,
+      "chg_ytd": 20.77,
       "market_name": "上海主板",
       "researchers": [
         "终身黑白"
@@ -3258,7 +3259,7 @@
       "change_percent": -0.37,
       "chg_5d": -1.21,
       "chg_20d": -10.33,
-      "chg_ytd": -31.77,
+      "chg_ytd": -31.36,
       "market_name": "深圳主板",
       "researchers": [
         "终身黑白"
@@ -3272,7 +3273,7 @@
       "change_percent": -0.59,
       "chg_5d": 2.91,
       "chg_20d": -3.47,
-      "chg_ytd": -49.49,
+      "chg_ytd": -48.09,
       "market_name": "上海主板",
       "researchers": [
         "郭小松驾道"
@@ -3286,7 +3287,7 @@
       "change_percent": 0.92,
       "chg_5d": 1.61,
       "chg_20d": -8.29,
-      "chg_ytd": -23.3,
+      "chg_ytd": -21.32,
       "market_name": "深圳主板",
       "researchers": [
         "郭小松驾道"
@@ -3300,7 +3301,7 @@
       "change_percent": 0.0,
       "chg_5d": -0.36,
       "chg_20d": -0.93,
-      "chg_ytd": -8.28,
+      "chg_ytd": -10.53,
       "market_name": "上海主板",
       "researchers": [
         "快乐赌狗"
