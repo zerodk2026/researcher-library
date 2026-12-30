@@ -1,56 +1,56 @@
 {
-  "fetch_time": "2026-12-29 08:40:50",
+  "fetch_time": "2026-12-30 08:06:06",
   "total": 229,
   "skipped_non_stock": [
-    "银行量化选股系统",
-    "港股打新",
-    "多晶硅",
-    "保险股方法论",
-    "电解铝",
-    "城商行",
-    "能源套利",
-    "煤炭行业吨毛利",
-    "煤炭（十五五规划）",
-    "券商板块",
-    "投资体系",
-    "焦煤",
-    "HCC (Warrior Met Coal)",
-    "银行估值方法论",
-    "柴油炼化",
-    "实盘月报",
-    "消费板块",
-    "油运",
-    "互联网估值框架",
-    "低估值轮動组合（实盘）",
-    "煤炭行业",
-    "银华日利",
-    "创新药",
-    "AI资本开支",
-    "券商估值方法论",
-    "_研究体系_",
-    "铜板块",
-    "铜",
-    "油气",
-    "工程机械",
-    "FML (Focus Minerals)",
-    "300非银金融指数",
-    "黄金与铜周期",
-    "资源品价格框架",
-    "汽车板块",
-    "家电板块",
-    "白酒板块",
-    "黄金",
-    "汽车整车",
-    "厄尔尼诺与能源宏观",
-    "DeepSeek",
-    "银行股方法论",
-    "回购注销与股东回报",
-    "煤炭板块",
-    "破产银行保险股组合",
-    "西藏铜矿资源税",
     "半导体存储",
+    "回购注销与股东回报",
+    "铜板块",
+    "保险股方法论",
+    "实盘月报",
+    "破产银行保险股组合",
+    "厄尔尼诺与能源宏观",
+    "汽车整车",
+    "铜",
+    "能源套利",
+    "投资体系",
+    "家电板块",
+    "油运",
+    "柴油炼化",
     "银行",
     "AI大模型",
+    "AI资本开支",
+    "西藏铜矿资源税",
+    "煤炭（十五五规划）",
+    "银行股方法论",
+    "互联网估值框架",
+    "黄金",
+    "资源品价格框架",
+    "工程机械",
+    "汽车板块",
+    "煤炭板块",
+    "港股打新",
+    "银行估值方法论",
+    "DeepSeek",
+    "低估值轮動组合（实盘）",
+    "城商行",
+    "FML (Focus Minerals)",
+    "黄金与铜周期",
+    "电解铝",
+    "券商板块",
+    "创新药",
+    "油气",
+    "银华日利",
+    "煤炭行业",
+    "焦煤",
+    "消费板块",
+    "多晶硅",
+    "_研究体系_",
+    "银行量化选股系统",
+    "白酒板块",
+    "煤炭行业吨毛利",
+    "300非银金融指数",
+    "券商估值方法论",
+    "HCC (Warrior Met Coal)",
     "英伟达",
     "阿里巴巴-W",
     "宏观观点",
@@ -92,11 +92,11 @@
     "泡泡玛特": {
       "code": "hk09992",
       "name": "泡泡玛特",
-      "price": 138.2,
-      "change_percent": -2.19,
-      "chg_5d": 0.88,
-      "chg_20d": -2.12,
-      "chg_ytd": -12.59,
+      "price": 140.9,
+      "change_percent": 1.95,
+      "chg_5d": -2.29,
+      "chg_20d": 0.71,
+      "chg_ytd": -10.82,
       "market_name": "港交所",
       "researchers": [
         "猫大人的FIRE计划",
@@ -110,11 +110,11 @@
     "吉利汽车": {
       "code": "hk00175",
       "name": "吉利汽车",
-      "price": 14.1,
-      "change_percent": -4.15,
-      "chg_5d": 2.69,
-      "chg_20d": 5.62,
-      "chg_ytd": -21.75,
+      "price": 14.38,
+      "change_percent": 1.99,
+      "chg_5d": 3.9,
+      "chg_20d": 9.44,
+      "chg_ytd": -18.39,
       "market_name": "港股",
       "researchers": [
         "猫大人的FIRE计划",
@@ -127,11 +127,11 @@
     "紫金矿业": {
       "code": "sh601899",
       "name": "紫金矿业",
-      "price": 24.58,
-      "change_percent": -1.13,
-      "chg_5d": -0.81,
-      "chg_20d": -1.29,
-      "chg_ytd": -13.6,
+      "price": 24.5,
+      "change_percent": -0.33,
+      "chg_5d": -1.13,
+      "chg_20d": -1.01,
+      "chg_ytd": -15.95,
       "market_name": "上海主板",
       "researchers": [
         "猫大人的FIRE计划",
@@ -153,11 +153,11 @@
     "沃尔核材": {
       "code": "sz002130",
       "name": "沃尔核材",
-      "price": 13.07,
-      "change_percent": 0.08,
-      "chg_5d": -5.77,
-      "chg_20d": -4.88,
-      "chg_ytd": -35.65,
+      "price": 12.99,
+      "change_percent": -0.61,
+      "chg_5d": -5.18,
+      "chg_20d": -5.53,
+      "chg_ytd": -35.88,
       "market_name": "深圳主板",
       "researchers": [
         "猫大人的FIRE计划"
@@ -167,11 +167,11 @@
     "宁德时代": {
       "code": "sz300750",
       "name": "宁德时代",
-      "price": 208.88,
-      "change_percent": 1.2,
-      "chg_5d": 0.04,
-      "chg_20d": -4.53,
-      "chg_ytd": -46.66,
+      "price": 206.71,
+      "change_percent": -1.04,
+      "chg_5d": -0.51,
+      "chg_20d": -6.04,
+      "chg_ytd": -49.53,
       "market_name": "创业板",
       "researchers": [
         "猫大人的FIRE计划",
@@ -185,11 +185,11 @@
     "中国宏桥": {
       "code": "hk01378",
       "name": "中国宏桥",
-      "price": 16.68,
-      "change_percent": -2.17,
-      "chg_5d": -2.74,
-      "chg_20d": -3.53,
-      "chg_ytd": -25.07,
+      "price": 16.46,
+      "change_percent": -1.32,
+      "chg_5d": -3.74,
+      "chg_20d": -5.57,
+      "chg_ytd": -23.73,
       "market_name": "港股",
       "researchers": [
         "猫大人的FIRE计划",
@@ -205,11 +205,11 @@
     "禾赛科技": {
       "code": "hk02525",
       "name": "禾赛-W",
-      "price": 17.23,
-      "change_percent": -4.38,
-      "chg_5d": 9.19,
-      "chg_20d": 35.24,
-      "chg_ytd": -86.42,
+      "price": 16.89,
+      "change_percent": -1.97,
+      "chg_5d": 0.84,
+      "chg_20d": 24.01,
+      "chg_ytd": -86.39,
       "market_name": "港股",
       "researchers": [
         "猫大人的FIRE计划"
@@ -219,11 +219,11 @@
     "速腾聚创": {
       "code": "hk02498",
       "name": "速腾聚创",
-      "price": 13.35,
-      "change_percent": -6.51,
-      "chg_5d": -4.3,
-      "chg_20d": -2.91,
-      "chg_ytd": -40.13,
+      "price": 13.5,
+      "change_percent": 1.12,
+      "chg_5d": -6.77,
+      "chg_20d": -4.26,
+      "chg_ytd": -39.41,
       "market_name": "港股",
       "researchers": [
         "猫大人的FIRE计划"
@@ -233,11 +233,11 @@
     "中芯国际": {
       "code": "sh688981",
       "name": "中芯国际",
-      "price": 109.55,
-      "change_percent": -5.15,
-      "chg_5d": -6.57,
-      "chg_20d": -19.26,
-      "chg_ytd": -22.18,
+      "price": 108.28,
+      "change_percent": -1.16,
+      "chg_5d": -6.53,
+      "chg_20d": -17.34,
+      "chg_ytd": -24.59,
       "market_name": "科创板",
       "researchers": [
         "猫大人的FIRE计划",
@@ -249,11 +249,11 @@
     "腾讯控股": {
       "code": "hk00700",
       "name": "腾讯控股",
-      "price": 351.8,
-      "change_percent": -2.01,
-      "chg_5d": 3.17,
-      "chg_20d": -0.06,
-      "chg_ytd": -15.02,
+      "price": 348.2,
+      "change_percent": -1.02,
+      "chg_5d": -0.34,
+      "chg_20d": -3.06,
+      "chg_ytd": -18.76,
       "market_name": "港股",
       "researchers": [
         "猫大人的FIRE计划",
@@ -275,11 +275,11 @@
     "小米集团": {
       "code": "hk01810",
       "name": "小米集团-W",
-      "price": 23.94,
-      "change_percent": -5.3,
-      "chg_5d": -1.16,
-      "chg_20d": -13.88,
-      "chg_ytd": 5.84,
+      "price": 23.98,
+      "change_percent": 0.17,
+      "chg_5d": -2.91,
+      "chg_20d": -10.25,
+      "chg_ytd": 5.45,
       "market_name": "港股",
       "researchers": [
         "猫大人的FIRE计划",
@@ -291,11 +291,11 @@
     "小鹏汽车": {
       "code": "hk09868",
       "name": "小鹏集团-W",
-      "price": 36.12,
-      "change_percent": -6.13,
-      "chg_5d": 2.96,
-      "chg_20d": -1.37,
-      "chg_ytd": -27.9,
+      "price": 36.06,
+      "change_percent": -0.17,
+      "chg_5d": -9.21,
+      "chg_20d": 2.68,
+      "chg_ytd": -26.41,
       "market_name": "港股",
       "researchers": [
         "猫大人的FIRE计划",
@@ -307,10 +307,10 @@
       "code": "hk00546",
       "name": "阜丰集团",
       "price": 3.84,
-      "change_percent": 0.79,
-      "chg_5d": 2.13,
-      "chg_20d": 0.92,
-      "chg_ytd": -20.0,
+      "change_percent": 0.0,
+      "chg_5d": 2.26,
+      "chg_20d": 0.52,
+      "chg_ytd": -24.71,
       "market_name": "港股",
       "researchers": [
         "许舒"
@@ -320,11 +320,11 @@
     "海天国际": {
       "code": "hk01882",
       "name": "海天国际",
-      "price": 18.07,
-      "change_percent": 3.2,
-      "chg_5d": 5.55,
-      "chg_20d": 5.73,
-      "chg_ytd": -4.24,
+      "price": 18.1,
+      "change_percent": 0.17,
+      "chg_5d": 6.1,
+      "chg_20d": 5.29,
+      "chg_ytd": -7.18,
       "market_name": "港股",
       "researchers": [
         "许舒"
@@ -334,11 +334,11 @@
     "波司登": {
       "code": "hk03998",
       "name": "波司登",
-      "price": 4.67,
-      "change_percent": 0.43,
-      "chg_5d": 2.41,
-      "chg_20d": 5.54,
-      "chg_ytd": 22.89,
+      "price": 4.705,
+      "change_percent": 0.75,
+      "chg_5d": 4.09,
+      "chg_20d": 4.56,
+      "chg_ytd": 26.82,
       "market_name": "港股",
       "researchers": [
         "许舒",
@@ -350,11 +350,11 @@
     "海丰国际": {
       "code": "hk01308",
       "name": "海丰国际",
-      "price": 44.3,
-      "change_percent": 0.68,
-      "chg_5d": 3.55,
-      "chg_20d": 7.52,
-      "chg_ytd": 43.83,
+      "price": 45.16,
+      "change_percent": 1.94,
+      "chg_5d": 4.88,
+      "chg_20d": 8.3,
+      "chg_ytd": 42.46,
       "market_name": "港股",
       "researchers": [
         "许舒"
@@ -364,11 +364,11 @@
     "福耀玻璃": {
       "code": "sh600660",
       "name": "福耀玻璃",
-      "price": 58.2,
-      "change_percent": 0.09,
-      "chg_5d": 2.5,
-      "chg_20d": 6.26,
-      "chg_ytd": 19.65,
+      "price": 58.31,
+      "change_percent": 0.19,
+      "chg_5d": 0.74,
+      "chg_20d": 5.56,
+      "chg_ytd": 18.85,
       "market_name": "上海主板",
       "researchers": [
         "许舒",
@@ -379,11 +379,11 @@
     "中国食品": {
       "code": "hk00506",
       "name": "中国食品",
-      "price": 3.785,
-      "change_percent": -2.07,
-      "chg_5d": -2.95,
-      "chg_20d": 0.53,
-      "chg_ytd": 17.91,
+      "price": 3.945,
+      "change_percent": 4.23,
+      "chg_5d": 2.47,
+      "chg_20d": 4.37,
+      "chg_ytd": 26.44,
       "market_name": "港股",
       "researchers": [
         "许舒"
@@ -393,11 +393,11 @@
     "华润饮料": {
       "code": "hk02460",
       "name": "华润饮料",
-      "price": 7.455,
-      "change_percent": -0.33,
-      "chg_5d": -0.73,
-      "chg_20d": 0.81,
-      "chg_ytd": 0.88,
+      "price": 7.47,
+      "change_percent": 0.2,
+      "chg_5d": -0.13,
+      "chg_20d": 1.36,
+      "chg_ytd": 1.36,
       "market_name": "港股",
       "researchers": [
         "TerryP57",
@@ -408,11 +408,11 @@
     "美团": {
       "code": "hk03690",
       "name": "美团-W",
-      "price": 69.8,
-      "change_percent": -2.17,
-      "chg_5d": 3.64,
-      "chg_20d": 2.87,
-      "chg_ytd": 0.72,
+      "price": 68.8,
+      "change_percent": -1.43,
+      "chg_5d": -0.65,
+      "chg_20d": -0.36,
+      "chg_ytd": 2.15,
       "market_name": "港股",
       "researchers": [
         "TerryP57",
@@ -423,11 +423,11 @@
     "申洲国际": {
       "code": "hk02313",
       "name": "申洲国际",
-      "price": 43.44,
-      "change_percent": -0.5,
-      "chg_5d": 1.73,
-      "chg_20d": 3.43,
-      "chg_ytd": 5.8,
+      "price": 44.16,
+      "change_percent": 1.66,
+      "chg_5d": 5.09,
+      "chg_20d": 4.15,
+      "chg_ytd": 9.04,
       "market_name": "港股",
       "researchers": [
         "TerryP57",
@@ -438,11 +438,11 @@
     "壁仞科技": {
       "code": "hk06082",
       "name": "壁仞科技",
-      "price": 13.49,
-      "change_percent": -10.42,
-      "chg_5d": -18.73,
-      "chg_20d": -17.94,
-      "chg_ytd": -77.85,
+      "price": 13.59,
+      "change_percent": 0.74,
+      "chg_5d": -20.29,
+      "chg_20d": -27.17,
+      "chg_ytd": -77.72,
       "market_name": "港股",
       "researchers": [
         "TerryP57"
@@ -452,8 +452,8 @@
     "富途控股": {
       "code": "usFUTU",
       "name": "富途控股",
-      "price": 88.78,
-      "change_percent": -3.27,
+      "price": 88.05,
+      "change_percent": -0.82,
       "chg_5d": 0,
       "chg_20d": 0,
       "chg_ytd": 0,
@@ -466,11 +466,11 @@
     "建设银行": {
       "code": "sh601939",
       "name": "建设银行",
-      "price": 11.72,
-      "change_percent": 0.09,
-      "chg_5d": 2.72,
-      "chg_20d": -3.38,
-      "chg_ytd": 23.63,
+      "price": 11.74,
+      "change_percent": 0.17,
+      "chg_5d": 1.47,
+      "chg_20d": -2.49,
+      "chg_ytd": 23.06,
       "market_name": "上海主板",
       "researchers": [
         "TerryP57"
@@ -480,11 +480,11 @@
     "康方生物": {
       "code": "hk09926",
       "name": "康方生物",
-      "price": 76.55,
-      "change_percent": -6.82,
-      "chg_5d": -10.1,
-      "chg_20d": 33.36,
-      "chg_ytd": -10.99,
+      "price": 77.35,
+      "change_percent": 1.05,
+      "chg_5d": -8.08,
+      "chg_20d": 29.89,
+      "chg_ytd": -11.24,
       "market_name": "港股",
       "researchers": [
         "TerryP57",
@@ -495,11 +495,11 @@
     "阿里巴巴": {
       "code": "hk09988",
       "name": "阿里巴巴-W",
-      "price": 81.2,
-      "change_percent": -3.04,
-      "chg_5d": -0.31,
-      "chg_20d": -8.04,
-      "chg_ytd": -18.1,
+      "price": 80.9,
+      "change_percent": -0.37,
+      "chg_5d": -4.2,
+      "chg_20d": -9.1,
+      "chg_ytd": -16.86,
       "market_name": "港股",
       "researchers": [
         "TerryP57",
@@ -512,11 +512,11 @@
     "华阳股份": {
       "code": "sh600348",
       "name": "华阳股份",
-      "price": 8.51,
-      "change_percent": -0.12,
-      "chg_5d": 0.83,
-      "chg_20d": 6.51,
-      "chg_ytd": 6.91,
+      "price": 8.43,
+      "change_percent": -0.94,
+      "chg_5d": -1.86,
+      "chg_20d": 5.11,
+      "chg_ytd": 3.82,
       "market_name": "上海主板",
       "researchers": [
         "油菜君",
@@ -527,11 +527,11 @@
     "铜陵有色": {
       "code": "sz000630",
       "name": "铜陵有色",
-      "price": 4.25,
-      "change_percent": -1.39,
-      "chg_5d": -4.28,
-      "chg_20d": -4.71,
-      "chg_ytd": -44.73,
+      "price": 4.22,
+      "change_percent": -0.71,
+      "chg_5d": -4.09,
+      "chg_20d": -5.17,
+      "chg_ytd": -45.9,
       "market_name": "深圳主板",
       "researchers": [
         "油菜君",
@@ -544,11 +544,11 @@
     "特变电工": {
       "code": "sh600089",
       "name": "特变电工",
-      "price": 17.9,
-      "change_percent": 0.56,
-      "chg_5d": -1.7,
-      "chg_20d": -4.64,
-      "chg_ytd": -21.97,
+      "price": 17.4,
+      "change_percent": -2.79,
+      "chg_5d": -4.24,
+      "chg_20d": -5.69,
+      "chg_ytd": -29.53,
       "market_name": "上海主板",
       "researchers": [
         "油菜君",
@@ -561,11 +561,11 @@
     "兖矿能源": {
       "code": "hk01171",
       "name": "兖矿能源",
-      "price": 11.81,
-      "change_percent": -0.84,
-      "chg_5d": -0.59,
-      "chg_20d": 10.58,
-      "chg_ytd": -2.64,
+      "price": 11.77,
+      "change_percent": -0.34,
+      "chg_5d": -0.34,
+      "chg_20d": 10.72,
+      "chg_ytd": -3.13,
       "market_name": "港股",
       "researchers": [
         "油菜君",
@@ -576,11 +576,11 @@
     "中煤能源": {
       "code": "sh601898",
       "name": "中煤能源",
-      "price": 14.09,
-      "change_percent": 1.08,
-      "chg_5d": 0.79,
-      "chg_20d": 8.3,
-      "chg_ytd": 8.38,
+      "price": 14.07,
+      "change_percent": -0.14,
+      "chg_5d": -1.19,
+      "chg_20d": 6.91,
+      "chg_ytd": 5.79,
       "market_name": "上海主板",
       "researchers": [
         "油菜君",
@@ -594,11 +594,11 @@
     "陕西能源": {
       "code": "sz001286",
       "name": "陕西能源",
-      "price": 10.03,
-      "change_percent": -0.2,
-      "chg_5d": 2.66,
-      "chg_20d": 2.35,
-      "chg_ytd": -5.02,
+      "price": 10.07,
+      "change_percent": 0.4,
+      "chg_5d": 2.86,
+      "chg_20d": 1.61,
+      "chg_ytd": -6.06,
       "market_name": "深圳主板",
       "researchers": [
         "油菜君",
@@ -611,11 +611,11 @@
     "中国海洋石油": {
       "code": "hk00883",
       "name": "中国海洋石油",
-      "price": 22.08,
-      "change_percent": 1.38,
-      "chg_5d": 1.94,
-      "chg_20d": 3.08,
-      "chg_ytd": 0.82,
+      "price": 22.1,
+      "change_percent": 0.09,
+      "chg_5d": 2.98,
+      "chg_20d": 3.56,
+      "chg_ytd": 2.79,
       "market_name": "港股",
       "researchers": [
         "油菜君",
@@ -634,11 +634,11 @@
     "盐湖": {
       "code": "sz000792",
       "name": "盐湖股份",
-      "price": 23.66,
-      "change_percent": 0.38,
-      "chg_5d": -0.34,
-      "chg_20d": 3.32,
-      "chg_ytd": -16.98,
+      "price": 23.36,
+      "change_percent": -1.27,
+      "chg_5d": -1.64,
+      "chg_20d": 2.5,
+      "chg_ytd": -23.91,
       "market_name": "深圳主板",
       "researchers": [
         "陈chensir"
@@ -648,11 +648,11 @@
     "中远海发": {
       "code": "sh601866",
       "name": "中远海发",
-      "price": 2.37,
-      "change_percent": 2.16,
-      "chg_5d": 2.6,
-      "chg_20d": 2.16,
-      "chg_ytd": 2.6,
+      "price": 2.34,
+      "change_percent": -1.27,
+      "chg_5d": 1.3,
+      "chg_20d": 1.74,
+      "chg_ytd": -0.43,
       "market_name": "上海主板",
       "researchers": [
         "陈chensir"
@@ -663,10 +663,10 @@
       "code": "sh601919",
       "name": "中远海控",
       "price": 18.85,
-      "change_percent": 2.84,
-      "chg_5d": 7.04,
-      "chg_20d": 7.59,
-      "chg_ytd": 46.01,
+      "change_percent": 0.0,
+      "chg_5d": 4.49,
+      "chg_20d": 6.14,
+      "chg_ytd": 41.84,
       "market_name": "上海主板",
       "researchers": [
         "陈chensir",
@@ -684,11 +684,11 @@
     "东方海外国际": {
       "code": "hk00316",
       "name": "东方海外国际",
-      "price": 151.1,
-      "change_percent": -0.46,
-      "chg_5d": 6.78,
-      "chg_20d": -0.59,
-      "chg_ytd": 25.19,
+      "price": 152.4,
+      "change_percent": 0.86,
+      "chg_5d": 6.87,
+      "chg_20d": -0.33,
+      "chg_ytd": 27.0,
       "market_name": "港股",
       "researchers": [
         "陈chensir",
@@ -700,11 +700,11 @@
     "中国飞鹤": {
       "code": "hk06186",
       "name": "中国飞鹤",
-      "price": 3.135,
-      "change_percent": -1.26,
-      "chg_5d": -0.63,
-      "chg_20d": 10.97,
-      "chg_ytd": 8.48,
+      "price": 3.105,
+      "change_percent": -0.96,
+      "chg_5d": -0.96,
+      "chg_20d": 12.3,
+      "chg_ytd": 8.57,
       "market_name": "港股",
       "researchers": [
         "陈chensir",
@@ -715,11 +715,11 @@
     "锡业股份": {
       "code": "sz000960",
       "name": "锡业股份",
-      "price": 19.84,
-      "change_percent": -0.75,
-      "chg_5d": -6.77,
-      "chg_20d": -7.85,
-      "chg_ytd": -54.74,
+      "price": 19.8,
+      "change_percent": -0.2,
+      "chg_5d": -5.13,
+      "chg_20d": -8.21,
+      "chg_ytd": -58.93,
       "market_name": "深市主板",
       "researchers": [
         "陈chensir"
@@ -729,11 +729,11 @@
     "金钼股份": {
       "code": "sh601958",
       "name": "金钼股份",
-      "price": 17.14,
-      "change_percent": -0.06,
-      "chg_5d": 2.76,
-      "chg_20d": 6.92,
-      "chg_ytd": -38.21,
+      "price": 17.35,
+      "change_percent": 1.23,
+      "chg_5d": 0.81,
+      "chg_20d": 5.86,
+      "chg_ytd": -44.12,
       "market_name": "上海主板",
       "researchers": [
         "大黄蚬子hgx"
@@ -743,11 +743,11 @@
     "洛阳钼业": {
       "code": "sh603993",
       "name": "洛阳钼业",
-      "price": 12.15,
-      "change_percent": -1.22,
-      "chg_5d": -3.26,
-      "chg_20d": -4.71,
-      "chg_ytd": -39.64,
+      "price": 12.05,
+      "change_percent": -0.82,
+      "chg_5d": -3.98,
+      "chg_20d": -3.91,
+      "chg_ytd": -43.98,
       "market_name": "上海主板",
       "researchers": [
         "大黄蚬子hgx",
@@ -759,11 +759,11 @@
     "国电电力": {
       "code": "sh600795",
       "name": "国电电力",
-      "price": 5.42,
-      "change_percent": 1.88,
-      "chg_5d": 3.63,
-      "chg_20d": 1.5,
-      "chg_ytd": 18.08,
+      "price": 5.41,
+      "change_percent": -0.18,
+      "chg_5d": 2.66,
+      "chg_20d": -0.92,
+      "chg_ytd": 17.1,
       "market_name": "上海主板",
       "researchers": [
         "大黄蚬子hgx",
@@ -774,11 +774,11 @@
     "兴业银锡": {
       "code": "sz000426",
       "name": "兴业银锡",
-      "price": 19.77,
-      "change_percent": -3.75,
-      "chg_5d": -7.62,
-      "chg_20d": -8.56,
-      "chg_ytd": -49.36,
+      "price": 20.0,
+      "change_percent": 1.16,
+      "chg_5d": -4.53,
+      "chg_20d": -5.57,
+      "chg_ytd": -52.82,
       "market_name": "深圳主板",
       "researchers": [
         "大黄蚬子hgx",
@@ -789,11 +789,11 @@
     "京东方A": {
       "code": "sz000725",
       "name": "京东方Ａ",
-      "price": 4.1,
-      "change_percent": -0.49,
-      "chg_5d": -6.18,
-      "chg_20d": -13.87,
-      "chg_ytd": -39.71,
+      "price": 4.17,
+      "change_percent": 1.71,
+      "chg_5d": -2.8,
+      "chg_20d": -8.35,
+      "chg_ytd": -39.12,
       "market_name": "深圳主板",
       "researchers": [
         "大黄蚬子hgx"
@@ -803,11 +803,11 @@
     "中国化学": {
       "code": "sh601117",
       "name": "中国化学",
-      "price": 7.45,
-      "change_percent": 2.19,
-      "chg_5d": 2.48,
-      "chg_20d": 5.82,
-      "chg_ytd": -6.29,
+      "price": 7.38,
+      "change_percent": -0.94,
+      "chg_5d": 1.93,
+      "chg_20d": 3.94,
+      "chg_ytd": -10.33,
       "market_name": "上海主板",
       "researchers": [
         "大黄蚬子hgx"
@@ -817,11 +817,11 @@
     "盐湖股份": {
       "code": "sz000792",
       "name": "盐湖股份",
-      "price": 23.66,
-      "change_percent": 0.38,
-      "chg_5d": -0.34,
-      "chg_20d": 3.32,
-      "chg_ytd": -16.98,
+      "price": 23.36,
+      "change_percent": -1.27,
+      "chg_5d": -1.64,
+      "chg_20d": 2.5,
+      "chg_ytd": -23.91,
       "market_name": "深圳主板",
       "researchers": [
         "大黄蚬子hgx",
@@ -834,11 +834,11 @@
     "王氏港建": {
       "code": "hk00532",
       "name": "王氏港建",
-      "price": 0.265,
-      "change_percent": 0.0,
-      "chg_5d": -3.64,
-      "chg_20d": -1.85,
-      "chg_ytd": -48.04,
+      "price": 0.275,
+      "change_percent": 3.77,
+      "chg_5d": 1.85,
+      "chg_20d": -1.79,
+      "chg_ytd": -47.12,
       "market_name": "港股",
       "researchers": [
         "贪心和不甘心"
@@ -849,10 +849,10 @@
       "code": "hk00595",
       "name": "先思行集团",
       "price": 0.845,
-      "change_percent": -3.43,
-      "chg_5d": -1.74,
-      "chg_20d": -25.22,
-      "chg_ytd": 3.05,
+      "change_percent": 0.0,
+      "chg_5d": -6.11,
+      "chg_20d": -26.2,
+      "chg_ytd": -5.06,
       "market_name": "港股",
       "researchers": [
         "贪心和不甘心"
@@ -863,10 +863,10 @@
       "code": "hk00433",
       "name": "北方矿业",
       "price": 0.028,
-      "change_percent": -3.45,
+      "change_percent": 0.0,
       "chg_5d": -3.45,
       "chg_20d": -6.67,
-      "chg_ytd": -60.56,
+      "chg_ytd": -60.0,
       "market_name": "港股",
       "researchers": [
         "贪心和不甘心"
@@ -876,11 +876,11 @@
     "爱柯迪": {
       "code": "sh600933",
       "name": "爱柯迪",
-      "price": 17.44,
-      "change_percent": -2.46,
-      "chg_5d": 0.35,
-      "chg_20d": 30.73,
-      "chg_ytd": 10.17,
+      "price": 18.13,
+      "change_percent": 3.96,
+      "chg_5d": -2.0,
+      "chg_20d": 39.14,
+      "chg_ytd": 18.5,
       "market_name": "上海主板",
       "researchers": [
         "贪心和不甘心"
@@ -890,11 +890,11 @@
     "浩洋股份": {
       "code": "sz300833",
       "name": "浩洋股份",
-      "price": 36.7,
-      "change_percent": -0.6,
-      "chg_5d": -5.31,
-      "chg_20d": -2.34,
-      "chg_ytd": 14.72,
+      "price": 36.88,
+      "change_percent": 0.49,
+      "chg_5d": -3.43,
+      "chg_20d": -0.67,
+      "chg_ytd": 19.47,
       "market_name": "创业板",
       "researchers": [
         "贪心和不甘心"
@@ -904,11 +904,11 @@
     "卡罗特": {
       "code": "hk02549",
       "name": "卡罗特",
-      "price": 4.28,
-      "change_percent": 2.03,
-      "chg_5d": 1.9,
-      "chg_20d": 2.64,
-      "chg_ytd": 4.39,
+      "price": 4.2,
+      "change_percent": -1.87,
+      "chg_5d": -0.83,
+      "chg_20d": -0.94,
+      "chg_ytd": 7.97,
       "market_name": "港股",
       "researchers": [
         "贪心和不甘心"
@@ -918,11 +918,11 @@
     "龙丰集团": {
       "code": "hk02290",
       "name": "龙丰集团",
-      "price": 3.23,
-      "change_percent": -1.37,
-      "chg_5d": -1.97,
-      "chg_20d": -10.03,
-      "chg_ytd": 50.23,
+      "price": 3.225,
+      "change_percent": -0.15,
+      "chg_5d": -3.15,
+      "chg_20d": -7.33,
+      "chg_ytd": 47.94,
       "market_name": "港股主板",
       "researchers": [
         "贪心和不甘心"
@@ -932,11 +932,11 @@
     "粉笔": {
       "code": "hk02469",
       "name": "粉笔",
-      "price": 0.164,
-      "change_percent": 1.23,
-      "chg_5d": -2.96,
-      "chg_20d": -21.9,
-      "chg_ytd": -65.11,
+      "price": 0.161,
+      "change_percent": -1.83,
+      "chg_5d": -4.73,
+      "chg_20d": -19.5,
+      "chg_ytd": -62.56,
       "market_name": "港股",
       "researchers": [
         "枯叶先生"
@@ -946,11 +946,11 @@
     "京能电力": {
       "code": "sh600578",
       "name": "京能电力",
-      "price": 4.75,
-      "change_percent": -0.84,
-      "chg_5d": 0.42,
-      "chg_20d": -0.84,
-      "chg_ytd": -35.9,
+      "price": 4.66,
+      "change_percent": -1.89,
+      "chg_5d": -0.21,
+      "chg_20d": -3.52,
+      "chg_ytd": -35.1,
       "market_name": "上海主板",
       "researchers": [
         "山湖水"
@@ -960,11 +960,11 @@
     "中国中车": {
       "code": "sh601766",
       "name": "中国中车",
-      "price": 6.9,
-      "change_percent": 2.53,
-      "chg_5d": 2.68,
-      "chg_20d": 4.07,
-      "chg_ytd": 28.49,
+      "price": 6.87,
+      "change_percent": -0.43,
+      "chg_5d": 2.08,
+      "chg_20d": 2.38,
+      "chg_ytd": 26.52,
       "market_name": "上海主板",
       "researchers": [
         "山湖水"
@@ -974,11 +974,11 @@
     "皖能电力": {
       "code": "sz000543",
       "name": "皖能电力",
-      "price": 7.4,
-      "change_percent": 0.0,
-      "chg_5d": -0.94,
-      "chg_20d": -1.46,
-      "chg_ytd": -3.01,
+      "price": 7.29,
+      "change_percent": -1.49,
+      "chg_5d": -1.75,
+      "chg_20d": -3.7,
+      "chg_ytd": -4.83,
       "market_name": "深圳主板",
       "researchers": [
         "山湖水"
@@ -988,11 +988,11 @@
     "华能国际": {
       "code": "sh600011",
       "name": "华能国际",
-      "price": 7.57,
-      "change_percent": 1.88,
-      "chg_5d": 2.02,
-      "chg_20d": 0.93,
-      "chg_ytd": 4.56,
+      "price": 7.5,
+      "change_percent": -0.92,
+      "chg_5d": 0.81,
+      "chg_20d": -1.83,
+      "chg_ytd": 3.31,
       "market_name": "上海主板",
       "researchers": [
         "山湖水",
@@ -1003,11 +1003,11 @@
     "重庆机电": {
       "code": "hk02722",
       "name": "重庆机电",
-      "price": 1.065,
-      "change_percent": -1.84,
-      "chg_5d": -3.18,
-      "chg_20d": -4.48,
-      "chg_ytd": -54.29,
+      "price": 1.12,
+      "change_percent": 5.16,
+      "chg_5d": 1.82,
+      "chg_20d": -8.94,
+      "chg_ytd": -48.86,
       "market_name": "港股",
       "researchers": [
         "韭菲特"
@@ -1017,8 +1017,8 @@
     "新氧": {
       "code": "usSY",
       "name": "新氧",
-      "price": 1.98,
-      "change_percent": -5.26,
+      "price": 2.06,
+      "change_percent": 4.04,
       "chg_5d": 0,
       "chg_20d": 0,
       "chg_ytd": 0,
@@ -1031,11 +1031,11 @@
     "亿联网络": {
       "code": "sz300628",
       "name": "亿联网络",
-      "price": 46.58,
-      "change_percent": -0.28,
-      "chg_5d": 3.97,
-      "chg_20d": 5.1,
-      "chg_ytd": 41.8,
+      "price": 45.83,
+      "change_percent": -1.61,
+      "chg_5d": 2.39,
+      "chg_20d": 11.7,
+      "chg_ytd": 38.88,
       "market_name": "创业板",
       "researchers": [
         "韭菲特"
@@ -1045,11 +1045,11 @@
     "信邦控股": {
       "code": "hk01571",
       "name": "信邦控股",
-      "price": 3.18,
-      "change_percent": 1.44,
-      "chg_5d": 2.75,
-      "chg_20d": 0.16,
-      "chg_ytd": -15.43,
+      "price": 3.095,
+      "change_percent": -2.67,
+      "chg_5d": -0.16,
+      "chg_20d": -3.58,
+      "chg_ytd": -17.69,
       "market_name": "港股",
       "researchers": [
         "鲁放",
@@ -1060,11 +1060,11 @@
     "中国太平": {
       "code": "hk00966",
       "name": "中国太平",
-      "price": 16.99,
-      "change_percent": 1.19,
-      "chg_5d": 4.17,
-      "chg_20d": -1.39,
-      "chg_ytd": -15.89,
+      "price": 17.25,
+      "change_percent": 1.53,
+      "chg_5d": 5.31,
+      "chg_20d": -3.31,
+      "chg_ytd": -9.26,
       "market_name": "港股",
       "researchers": [
         "鲁放",
@@ -1078,9 +1078,9 @@
       "name": "民生银行",
       "price": 3.145,
       "change_percent": 0.0,
-      "chg_5d": 6.07,
-      "chg_20d": 2.11,
-      "chg_ytd": -5.84,
+      "chg_5d": 4.66,
+      "chg_20d": 4.14,
+      "chg_ytd": -3.82,
       "market_name": "港股",
       "researchers": [
         "鲁放"
@@ -1090,11 +1090,11 @@
     "天坛生物": {
       "code": "sh600161",
       "name": "天坛生物",
-      "price": 11.12,
-      "change_percent": 1.09,
-      "chg_5d": -1.07,
-      "chg_20d": -1.16,
-      "chg_ytd": -8.48,
+      "price": 11.22,
+      "change_percent": 0.9,
+      "chg_5d": 0.18,
+      "chg_20d": 0.99,
+      "chg_ytd": -5.4,
       "market_name": "上海主板",
       "researchers": [
         "飞翔芸"
@@ -1104,11 +1104,11 @@
     "宏达股份": {
       "code": "sh600331",
       "name": "宏达股份",
-      "price": 8.98,
-      "change_percent": 0.11,
-      "chg_5d": -3.85,
-      "chg_20d": -3.13,
-      "chg_ytd": -29.73,
+      "price": 8.83,
+      "change_percent": -1.67,
+      "chg_5d": -5.05,
+      "chg_20d": -5.66,
+      "chg_ytd": -32.49,
       "market_name": "上海主板",
       "researchers": [
         "飞翔芸",
@@ -1119,11 +1119,11 @@
     "恒力石化": {
       "code": "sh600346",
       "name": "恒力石化",
-      "price": 15.83,
-      "change_percent": 0.19,
-      "chg_5d": -1.55,
-      "chg_20d": 6.6,
-      "chg_ytd": -7.54,
+      "price": 15.69,
+      "change_percent": -0.88,
+      "chg_5d": -3.15,
+      "chg_20d": 6.45,
+      "chg_ytd": -16.81,
       "market_name": "上海主板",
       "researchers": [
         "飞翔芸"
@@ -1133,11 +1133,11 @@
     "川恒股份": {
       "code": "sz002895",
       "name": "川恒股份",
-      "price": 33.56,
-      "change_percent": -1.41,
-      "chg_5d": 1.7,
-      "chg_20d": 7.15,
-      "chg_ytd": 16.53,
+      "price": 33.47,
+      "change_percent": -0.27,
+      "chg_5d": -1.44,
+      "chg_20d": 6.42,
+      "chg_ytd": 6.63,
       "market_name": "深圳主板",
       "researchers": [
         "飞翔芸"
@@ -1147,11 +1147,11 @@
     "兆易创新": {
       "code": "sh603986",
       "name": "兆易创新",
-      "price": 196.2,
-      "change_percent": -1.87,
-      "chg_5d": -13.08,
-      "chg_20d": -17.93,
-      "chg_ytd": -69.49,
+      "price": 198.5,
+      "change_percent": 1.17,
+      "chg_5d": -6.76,
+      "chg_20d": -18.19,
+      "chg_ytd": -70.81,
       "market_name": "上海主板",
       "researchers": [
         "飞翔芸",
@@ -1163,11 +1163,11 @@
     "ST司特": {
       "code": "sz002538",
       "name": "ST司特",
-      "price": 6.0,
-      "change_percent": -2.28,
-      "chg_5d": -3.38,
-      "chg_20d": 4.71,
-      "chg_ytd": 8.5,
+      "price": 5.99,
+      "change_percent": -0.17,
+      "chg_5d": -4.92,
+      "chg_20d": 3.81,
+      "chg_ytd": 1.53,
       "market_name": "深圳主板",
       "researchers": [
         "飞翔芸"
@@ -1177,11 +1177,11 @@
     "万华化学": {
       "code": "sh600309",
       "name": "万华化学",
-      "price": 66.72,
-      "change_percent": 0.11,
-      "chg_5d": -2.64,
-      "chg_20d": -3.57,
-      "chg_ytd": -2.33,
+      "price": 67.39,
+      "change_percent": 1.0,
+      "chg_5d": -1.27,
+      "chg_20d": -3.76,
+      "chg_ytd": -9.88,
       "market_name": "上海主板",
       "researchers": [
         "飞翔芸"
@@ -1191,11 +1191,11 @@
     "中际旭创": {
       "code": "sz300308",
       "name": "中际旭创",
-      "price": 369.02,
-      "change_percent": 2.01,
-      "chg_5d": -17.18,
-      "chg_20d": -30.66,
-      "chg_ytd": -73.0,
+      "price": 382.32,
+      "change_percent": 3.6,
+      "chg_5d": -4.76,
+      "chg_20d": -22.73,
+      "chg_ytd": -72.57,
       "market_name": "创业板",
       "researchers": [
         "飞翔芸",
@@ -1207,11 +1207,11 @@
     "山东黄金": {
       "code": "sh600547",
       "name": "山东黄金",
-      "price": 23.42,
-      "change_percent": -3.14,
-      "chg_5d": -3.14,
-      "chg_20d": -4.87,
-      "chg_ytd": -12.02,
+      "price": 23.76,
+      "change_percent": 1.45,
+      "chg_5d": -1.66,
+      "chg_20d": -2.62,
+      "chg_ytd": -11.08,
       "market_name": "上海主板",
       "researchers": [
         "飞翔芸",
@@ -1222,11 +1222,11 @@
     "中矿资源": {
       "code": "sz002738",
       "name": "中矿资源",
-      "price": 32.18,
-      "change_percent": -1.17,
-      "chg_5d": -3.07,
-      "chg_20d": -1.77,
-      "chg_ytd": -44.51,
+      "price": 31.97,
+      "change_percent": -0.65,
+      "chg_5d": -3.0,
+      "chg_20d": -3.56,
+      "chg_ytd": -49.13,
       "market_name": "深圳主板",
       "researchers": [
         "飞翔芸",
@@ -1237,11 +1237,11 @@
     "青岛港": {
       "code": "sh601298",
       "name": "青岛港",
-      "price": 11.61,
-      "change_percent": 1.22,
-      "chg_5d": 8.71,
-      "chg_20d": 15.98,
-      "chg_ytd": 44.94,
+      "price": 11.57,
+      "change_percent": -0.34,
+      "chg_5d": 7.03,
+      "chg_20d": 13.88,
+      "chg_ytd": 44.62,
       "market_name": "上海主板",
       "researchers": [
         "挚爱子洲"
@@ -1251,11 +1251,11 @@
     "天山铝业": {
       "code": "sz002532",
       "name": "天山铝业",
-      "price": 9.91,
-      "change_percent": -0.1,
-      "chg_5d": -3.97,
-      "chg_20d": -0.7,
-      "chg_ytd": -13.9,
+      "price": 9.77,
+      "change_percent": -1.41,
+      "chg_5d": -5.42,
+      "chg_20d": -4.4,
+      "chg_ytd": -18.85,
       "market_name": "深圳主板",
       "researchers": [
         "挚爱子洲",
@@ -1267,11 +1267,11 @@
     "陕西煤业": {
       "code": "sh601225",
       "name": "陕西煤业",
-      "price": 29.1,
-      "change_percent": 0.62,
-      "chg_5d": 1.08,
-      "chg_20d": 7.22,
-      "chg_ytd": 32.27,
+      "price": 28.82,
+      "change_percent": -0.96,
+      "chg_5d": -1.64,
+      "chg_20d": 3.11,
+      "chg_ytd": 29.64,
       "market_name": "上海主板",
       "researchers": [
         "挚爱子洲",
@@ -1285,11 +1285,11 @@
     "电投能源": {
       "code": "sz002128",
       "name": "电投能源",
-      "price": 26.33,
-      "change_percent": -0.3,
-      "chg_5d": 0.92,
-      "chg_20d": 0.84,
-      "chg_ytd": 7.87,
+      "price": 26.01,
+      "change_percent": -1.22,
+      "chg_5d": -1.37,
+      "chg_20d": -1.63,
+      "chg_ytd": 0.54,
       "market_name": "深圳主板",
       "researchers": [
         "挚爱子洲",
@@ -1300,11 +1300,11 @@
     "招商银行": {
       "code": "sh600036",
       "name": "招商银行",
-      "price": 44.22,
-      "change_percent": 0.29,
-      "chg_5d": 4.0,
-      "chg_20d": 5.31,
-      "chg_ytd": 22.8,
+      "price": 44.75,
+      "change_percent": 1.2,
+      "chg_5d": 4.24,
+      "chg_20d": 5.69,
+      "chg_ytd": 22.1,
       "market_name": "上海主板",
       "researchers": [
         "挚爱子洲",
@@ -1315,11 +1315,11 @@
     "中国平安": {
       "code": "sh601318",
       "name": "中国平安",
-      "price": 55.1,
-      "change_percent": 0.31,
-      "chg_5d": 2.4,
-      "chg_20d": -1.25,
-      "chg_ytd": 13.82,
+      "price": 55.33,
+      "change_percent": 0.42,
+      "chg_5d": 1.97,
+      "chg_20d": -1.55,
+      "chg_ytd": 9.61,
       "market_name": "上海主板",
       "researchers": [
         "挚爱子洲",
@@ -1334,10 +1334,10 @@
       "code": "sh601101",
       "name": "昊华能源",
       "price": 11.2,
-      "change_percent": -1.5,
-      "chg_5d": -3.28,
-      "chg_20d": 5.36,
-      "chg_ytd": 6.06,
+      "change_percent": 0.0,
+      "chg_5d": -3.2,
+      "chg_20d": 5.26,
+      "chg_ytd": 2.85,
       "market_name": "上交所",
       "researchers": [
         "挚爱子洲",
@@ -1348,11 +1348,11 @@
     "中国神华": {
       "code": "sh601088",
       "name": "中国神华",
-      "price": 51.73,
-      "change_percent": 0.19,
-      "chg_5d": 3.15,
-      "chg_20d": 2.74,
-      "chg_ytd": 32.0,
+      "price": 51.57,
+      "change_percent": -0.31,
+      "chg_5d": 0.96,
+      "chg_20d": 3.2,
+      "chg_ytd": 30.59,
       "market_name": "上海主板",
       "researchers": [
         "挚爱子洲",
@@ -1366,11 +1366,11 @@
     "明泰铝业": {
       "code": "sh601677",
       "name": "明泰铝业",
-      "price": 13.51,
-      "change_percent": -0.59,
-      "chg_5d": -2.03,
-      "chg_20d": -0.88,
-      "chg_ytd": -17.22,
+      "price": 13.4,
+      "change_percent": -0.81,
+      "chg_5d": -3.25,
+      "chg_20d": -3.39,
+      "chg_ytd": -20.71,
       "market_name": "上海主板",
       "researchers": [
         "闯关东了吧"
@@ -1380,11 +1380,11 @@
     "焦作万方": {
       "code": "sz000612",
       "name": "焦作万方",
-      "price": 7.78,
-      "change_percent": -0.51,
-      "chg_5d": -3.35,
-      "chg_20d": -5.47,
-      "chg_ytd": -29.53,
+      "price": 7.64,
+      "change_percent": -1.8,
+      "chg_5d": -4.62,
+      "chg_20d": -8.06,
+      "chg_ytd": -38.73,
       "market_name": "深圳主板",
       "researchers": [
         "闯关东了吧",
@@ -1395,11 +1395,11 @@
     "中孚实业": {
       "code": "sh600595",
       "name": "中孚实业",
-      "price": 4.47,
-      "change_percent": 0.45,
-      "chg_5d": -3.25,
-      "chg_20d": -4.08,
-      "chg_ytd": -26.24,
+      "price": 4.42,
+      "change_percent": -1.12,
+      "chg_5d": -4.12,
+      "chg_20d": -5.76,
+      "chg_ytd": -30.61,
       "market_name": "上海主板",
       "researchers": [
         "闯关东了吧",
@@ -1410,11 +1410,11 @@
     "兰花科创": {
       "code": "sh600123",
       "name": "兰花科创",
-      "price": 5.54,
-      "change_percent": 0.0,
-      "chg_5d": -1.77,
-      "chg_20d": -2.46,
-      "chg_ytd": -7.82,
+      "price": 5.45,
+      "change_percent": -1.62,
+      "chg_5d": -3.54,
+      "chg_20d": -3.37,
+      "chg_ytd": -10.07,
       "market_name": "上海主板",
       "researchers": [
         "闯关东了吧",
@@ -1425,11 +1425,11 @@
     "普天通信集团": {
       "code": "hk01720",
       "name": "普天通信集团",
-      "price": 0.153,
-      "change_percent": 2.0,
-      "chg_5d": -12.07,
-      "chg_20d": -16.39,
-      "chg_ytd": -71.67,
+      "price": 0.154,
+      "change_percent": 0.65,
+      "chg_5d": -9.41,
+      "chg_20d": -23.0,
+      "chg_ytd": -72.0,
       "market_name": "港股",
       "researchers": [
         "反向研究"
@@ -1439,11 +1439,11 @@
     "中国三江化工": {
       "code": "hk02198",
       "name": "中国三江化工",
-      "price": 3.485,
-      "change_percent": 2.2,
-      "chg_5d": 13.89,
-      "chg_20d": 0.43,
-      "chg_ytd": 7.23,
+      "price": 3.665,
+      "change_percent": 5.16,
+      "chg_5d": 18.04,
+      "chg_20d": 2.52,
+      "chg_ytd": 25.09,
       "market_name": "港股",
       "researchers": [
         "反向研究"
@@ -1453,11 +1453,11 @@
     "卫星化学": {
       "code": "sz002648",
       "name": "卫星化学",
-      "price": 25.88,
-      "change_percent": 0.35,
-      "chg_5d": -0.77,
-      "chg_20d": 6.9,
-      "chg_ytd": 19.65,
+      "price": 25.95,
+      "change_percent": 0.27,
+      "chg_5d": -0.8,
+      "chg_20d": 5.57,
+      "chg_ytd": 3.06,
       "market_name": "深圳主板",
       "researchers": [
         "反向研究"
@@ -1467,11 +1467,11 @@
     "长飞光纤": {
       "code": "sh601869",
       "name": "长飞光纤",
-      "price": 224.75,
-      "change_percent": 7.59,
-      "chg_5d": -10.66,
-      "chg_20d": -7.73,
-      "chg_ytd": -54.45,
+      "price": 223.0,
+      "change_percent": -0.78,
+      "chg_5d": -3.44,
+      "chg_20d": -13.26,
+      "chg_ytd": -59.72,
       "market_name": "上海主板",
       "researchers": [
         "反向研究"
@@ -1481,11 +1481,11 @@
     "东方甄选": {
       "code": "hk01797",
       "name": "东方甄选",
-      "price": 27.08,
-      "change_percent": 0.89,
-      "chg_5d": 1.35,
-      "chg_20d": -3.49,
-      "chg_ytd": 22.42,
+      "price": 26.88,
+      "change_percent": -0.74,
+      "chg_5d": 0.37,
+      "chg_20d": -3.79,
+      "chg_ytd": 25.14,
       "market_name": "港股",
       "researchers": [
         "反向研究"
@@ -1495,11 +1495,11 @@
     "中国心连心化肥": {
       "code": "hk01866",
       "name": "中国心连心化肥",
-      "price": 9.045,
-      "change_percent": -2.22,
-      "chg_5d": -1.68,
-      "chg_20d": -2.06,
-      "chg_ytd": -9.19,
+      "price": 9.13,
+      "change_percent": 0.94,
+      "chg_5d": -0.05,
+      "chg_20d": -2.82,
+      "chg_ytd": -6.45,
       "market_name": "港股",
       "researchers": [
         "反向研究",
@@ -1511,11 +1511,11 @@
     "美的集团": {
       "code": "sz000333",
       "name": "美的集团",
-      "price": 95.24,
-      "change_percent": -0.48,
-      "chg_5d": 3.41,
-      "chg_20d": 2.87,
-      "chg_ytd": 30.25,
+      "price": 95.16,
+      "change_percent": -0.08,
+      "chg_5d": 1.56,
+      "chg_20d": 2.88,
+      "chg_ytd": 28.66,
       "market_name": "深圳主板",
       "researchers": [
         "夏至1987",
@@ -1527,11 +1527,11 @@
     "众安在线": {
       "code": "hk06060",
       "name": "众安在线",
-      "price": 7.94,
-      "change_percent": -1.31,
-      "chg_5d": 1.6,
-      "chg_20d": -7.41,
-      "chg_ytd": -19.88,
+      "price": 8.01,
+      "change_percent": 0.88,
+      "chg_5d": -1.29,
+      "chg_20d": -7.72,
+      "chg_ytd": -15.24,
       "market_name": "港股",
       "researchers": [
         "夏至1987"
@@ -1541,11 +1541,11 @@
     "药明康德": {
       "code": "sh603259",
       "name": "药明康德",
-      "price": 155.0,
-      "change_percent": 0.32,
-      "chg_5d": -1.07,
-      "chg_20d": 0.98,
-      "chg_ytd": 51.0,
+      "price": 156.35,
+      "change_percent": 0.87,
+      "chg_5d": 0.1,
+      "chg_20d": 3.55,
+      "chg_ytd": 46.82,
       "market_name": "上海主板",
       "researchers": [
         "夏至1987",
@@ -1556,11 +1556,11 @@
     "平安银行": {
       "code": "sz000001",
       "name": "平安银行",
-      "price": 12.08,
-      "change_percent": 0.17,
-      "chg_5d": 2.63,
-      "chg_20d": -1.15,
-      "chg_ytd": 17.62,
+      "price": 12.14,
+      "change_percent": 0.5,
+      "chg_5d": 1.85,
+      "chg_20d": -0.16,
+      "chg_ytd": 16.73,
       "market_name": "深圳主板",
       "researchers": [
         "夏至1987",
@@ -1571,11 +1571,11 @@
     "石头科技": {
       "code": "sh688169",
       "name": "石头科技",
-      "price": 159.7,
-      "change_percent": -2.21,
-      "chg_5d": -8.55,
-      "chg_20d": 11.28,
-      "chg_ytd": 65.46,
+      "price": 160.0,
+      "change_percent": 0.19,
+      "chg_5d": -7.82,
+      "chg_20d": 16.72,
+      "chg_ytd": 64.95,
       "market_name": "上海主板",
       "researchers": [
         "夏至1987"
@@ -1585,11 +1585,11 @@
     "宇树科技": {
       "code": "sh688836",
       "name": "宇树科技-W",
-      "price": 692.16,
-      "change_percent": 0.31,
-      "chg_5d": -3.46,
-      "chg_20d": -14.64,
-      "chg_ytd": -37.08,
+      "price": 678.89,
+      "change_percent": -1.92,
+      "chg_5d": -2.74,
+      "chg_20d": -8.96,
+      "chg_ytd": -38.28,
       "market_name": "科创板",
       "researchers": [
         "夏至1987",
@@ -1600,11 +1600,11 @@
     "泸州老窖": {
       "code": "sz000568",
       "name": "泸州老窖",
-      "price": 90.84,
-      "change_percent": -2.48,
-      "chg_5d": 4.8,
-      "chg_20d": 14.99,
-      "chg_ytd": 20.06,
+      "price": 91.23,
+      "change_percent": 0.43,
+      "chg_5d": 0.81,
+      "chg_20d": 15.23,
+      "chg_ytd": 19.58,
       "market_name": "深圳主板",
       "researchers": [
         "夏至1987",
@@ -1615,11 +1615,11 @@
     "宁波银行": {
       "code": "sz002142",
       "name": "宁波银行",
-      "price": 35.51,
-      "change_percent": -0.5,
-      "chg_5d": 4.07,
-      "chg_20d": 3.83,
-      "chg_ytd": 20.95,
+      "price": 36.31,
+      "change_percent": 2.25,
+      "chg_5d": 4.25,
+      "chg_20d": 4.76,
+      "chg_ytd": 22.96,
       "market_name": "深圳主板",
       "researchers": [
         "夏至1987",
@@ -1632,11 +1632,11 @@
     "青岛银行": {
       "code": "sz002948",
       "name": "青岛银行",
-      "price": 6.6,
-      "change_percent": -0.3,
-      "chg_5d": 0.61,
-      "chg_20d": 0.3,
-      "chg_ytd": 24.53,
+      "price": 6.64,
+      "change_percent": 0.61,
+      "chg_5d": 0.91,
+      "chg_20d": 0.15,
+      "chg_ytd": 23.42,
       "market_name": "深圳主板",
       "researchers": [
         "夏至1987",
@@ -1648,11 +1648,11 @@
     "齐鲁银行": {
       "code": "sh601665",
       "name": "齐鲁银行",
-      "price": 7.0,
-      "change_percent": -0.28,
-      "chg_5d": 2.94,
-      "chg_20d": 3.86,
-      "chg_ytd": 18.04,
+      "price": 7.08,
+      "change_percent": 1.14,
+      "chg_5d": 2.02,
+      "chg_20d": 3.81,
+      "chg_ytd": 20.41,
       "market_name": "上海主板",
       "researchers": [
         "夏至1987",
@@ -1665,11 +1665,11 @@
     "青农商行": {
       "code": "sz002958",
       "name": "青农商行",
-      "price": 2.96,
-      "change_percent": -0.34,
-      "chg_5d": -0.34,
-      "chg_20d": -1.0,
-      "chg_ytd": 9.63,
+      "price": 2.98,
+      "change_percent": 0.68,
+      "chg_5d": -0.33,
+      "chg_20d": -0.33,
+      "chg_ytd": 9.96,
       "market_name": "深圳主板",
       "researchers": [
         "夏至1987"
@@ -1679,11 +1679,11 @@
     "中山公用": {
       "code": "sz000685",
       "name": "中山公用",
-      "price": 10.34,
-      "change_percent": 1.17,
-      "chg_5d": 2.89,
-      "chg_20d": 2.89,
-      "chg_ytd": -0.58,
+      "price": 10.24,
+      "change_percent": -0.97,
+      "chg_5d": 2.09,
+      "chg_20d": 2.61,
+      "chg_ytd": -7.25,
       "market_name": "深圳主板",
       "researchers": [
         "夏至1987"
@@ -1693,11 +1693,11 @@
     "海康威视": {
       "code": "sz002415",
       "name": "海康威视",
-      "price": 36.55,
-      "change_percent": -0.57,
-      "chg_5d": 1.78,
-      "chg_20d": 6.72,
-      "chg_ytd": 15.48,
+      "price": 36.33,
+      "change_percent": -0.6,
+      "chg_5d": 1.06,
+      "chg_20d": 6.38,
+      "chg_ytd": 13.67,
       "market_name": "深圳主板",
       "researchers": [
         "夏至1987"
@@ -1707,11 +1707,11 @@
     "杭州银行": {
       "code": "sh600926",
       "name": "杭州银行",
-      "price": 18.26,
-      "change_percent": 0.83,
-      "chg_5d": 4.7,
-      "chg_20d": 5.43,
-      "chg_ytd": 20.61,
+      "price": 18.37,
+      "change_percent": 0.6,
+      "chg_5d": 3.43,
+      "chg_20d": 4.67,
+      "chg_ytd": 21.25,
       "market_name": "上海主板",
       "researchers": [
         "夏至1987",
@@ -1723,11 +1723,11 @@
     "龙资源": {
       "code": "hk01712",
       "name": "龙资源",
-      "price": 7.03,
-      "change_percent": -1.61,
-      "chg_5d": 0.21,
-      "chg_20d": 0.21,
-      "chg_ytd": -17.78,
+      "price": 7.115,
+      "change_percent": 1.21,
+      "chg_5d": 2.6,
+      "chg_20d": 0.78,
+      "chg_ytd": -16.78,
       "market_name": "港股",
       "researchers": [
         "李药师",
@@ -1738,11 +1738,11 @@
     "亚太资源": {
       "code": "hk01104",
       "name": "亚太资源",
-      "price": 1.59,
-      "change_percent": -2.75,
-      "chg_5d": -6.19,
-      "chg_20d": 0.0,
-      "chg_ytd": 11.19,
+      "price": 1.585,
+      "change_percent": -0.31,
+      "chg_5d": -5.09,
+      "chg_20d": -1.55,
+      "chg_ytd": 10.84,
       "market_name": "港股",
       "researchers": [
         "李药师"
@@ -1752,11 +1752,11 @@
     "耐普矿机": {
       "code": "sz300818",
       "name": "耐普矿机",
-      "price": 14.07,
-      "change_percent": -3.5,
-      "chg_5d": -6.07,
-      "chg_20d": -1.12,
-      "chg_ytd": -36.33,
+      "price": 14.35,
+      "change_percent": 1.99,
+      "chg_5d": -5.41,
+      "chg_20d": 1.06,
+      "chg_ytd": -35.68,
       "market_name": "深圳主板",
       "researchers": [
         "做人要厚道"
@@ -1766,11 +1766,11 @@
     "新城发展": {
       "code": "hk01030",
       "name": "新城发展",
-      "price": 1.285,
-      "change_percent": -1.91,
-      "chg_5d": -3.02,
-      "chg_20d": 1.58,
-      "chg_ytd": -10.14,
+      "price": 1.21,
+      "change_percent": -5.84,
+      "chg_5d": -8.33,
+      "chg_20d": -4.72,
+      "chg_ytd": -12.32,
       "market_name": "港股",
       "researchers": [
         "做人要厚道",
@@ -1783,11 +1783,11 @@
     "龙湖集团": {
       "code": "hk00960",
       "name": "龙湖集团",
-      "price": 3.34,
-      "change_percent": -3.19,
-      "chg_5d": -3.75,
-      "chg_20d": -6.44,
-      "chg_ytd": -48.22,
+      "price": 3.325,
+      "change_percent": -0.45,
+      "chg_5d": -5.54,
+      "chg_20d": -6.21,
+      "chg_ytd": -46.88,
       "market_name": "港股",
       "researchers": [
         "做人要厚道",
@@ -1798,11 +1798,11 @@
     "新城控股": {
       "code": "sh601155",
       "name": "新城控股",
-      "price": 11.35,
-      "change_percent": -0.61,
-      "chg_5d": -1.3,
-      "chg_20d": 5.09,
-      "chg_ytd": 4.9,
+      "price": 10.31,
+      "change_percent": -9.16,
+      "chg_5d": -12.63,
+      "chg_20d": -7.12,
+      "chg_ytd": -6.02,
       "market_name": "上海主板",
       "researchers": [
         "做人要厚道",
@@ -1814,11 +1814,11 @@
     "华晨中国": {
       "code": "hk01114",
       "name": "华晨中国",
-      "price": 1.445,
-      "change_percent": -4.62,
-      "chg_5d": 2.12,
-      "chg_20d": -7.96,
-      "chg_ytd": -29.17,
+      "price": 1.43,
+      "change_percent": -1.04,
+      "chg_5d": -2.72,
+      "chg_20d": -10.9,
+      "chg_ytd": -27.78,
       "market_name": "港股",
       "researchers": [
         "做人要厚道"
@@ -1828,11 +1828,11 @@
     "雅生活服务": {
       "code": "hk03319",
       "name": "雅生活服务",
-      "price": 2.385,
-      "change_percent": 0.63,
-      "chg_5d": 3.47,
-      "chg_20d": 27.88,
-      "chg_ytd": 11.45,
+      "price": 2.435,
+      "change_percent": 2.1,
+      "chg_5d": 4.96,
+      "chg_20d": 32.7,
+      "chg_ytd": 13.79,
       "market_name": "港股",
       "researchers": [
         "做人要厚道"
@@ -1842,11 +1842,11 @@
     "希迪智驾": {
       "code": "hk03881",
       "name": "希迪智驾",
-      "price": 6.525,
-      "change_percent": -6.45,
-      "chg_5d": -26.77,
-      "chg_20d": -35.46,
-      "chg_ytd": -71.61,
+      "price": 6.94,
+      "change_percent": 6.36,
+      "chg_5d": -3.07,
+      "chg_20d": -29.18,
+      "chg_ytd": -71.08,
       "market_name": "港股",
       "researchers": [
         "长期理性"
@@ -1856,11 +1856,11 @@
     "零跑汽车": {
       "code": "hk09863",
       "name": "零跑汽车",
-      "price": 28.02,
-      "change_percent": -2.71,
-      "chg_5d": 1.97,
-      "chg_20d": 0.07,
-      "chg_ytd": -18.59,
+      "price": 28.22,
+      "change_percent": 0.71,
+      "chg_5d": -0.56,
+      "chg_20d": 3.75,
+      "chg_ytd": -18.2,
       "market_name": "港股",
       "researchers": [
         "长期理性",
@@ -1871,11 +1871,11 @@
     "商米科技-W": {
       "code": "hk06810",
       "name": "商米科技-W",
-      "price": 294.0,
-      "change_percent": -2.84,
-      "chg_5d": -25.94,
-      "chg_20d": 185.16,
-      "chg_ytd": 307.2,
+      "price": 270.0,
+      "change_percent": -8.16,
+      "chg_5d": -28.57,
+      "chg_20d": 128.23,
+      "chg_ytd": 272.93,
       "market_name": "港股",
       "researchers": [
         "长期理性"
@@ -1885,11 +1885,11 @@
     "毛戈平": {
       "code": "hk01318",
       "name": "毛戈平",
-      "price": 52.15,
-      "change_percent": -4.92,
-      "chg_5d": -5.44,
-      "chg_20d": 3.06,
-      "chg_ytd": -0.57,
+      "price": 52.65,
+      "change_percent": 0.96,
+      "chg_5d": -3.31,
+      "chg_20d": 4.99,
+      "chg_ytd": 3.24,
       "market_name": "港股",
       "researchers": [
         "长期理性"
@@ -1899,11 +1899,11 @@
     "中国动力": {
       "code": "sh600482",
       "name": "中国动力",
-      "price": 28.74,
-      "change_percent": 1.41,
-      "chg_5d": -2.71,
-      "chg_20d": 1.63,
-      "chg_ytd": -13.56,
+      "price": 28.73,
+      "change_percent": -0.03,
+      "chg_5d": -3.04,
+      "chg_20d": 1.52,
+      "chg_ytd": -16.68,
       "market_name": "上海主板",
       "researchers": [
         "止疼片"
@@ -1913,11 +1913,11 @@
     "中国船舶": {
       "code": "sh600150",
       "name": "中国船舶",
-      "price": 36.8,
-      "change_percent": 2.19,
-      "chg_5d": 1.57,
-      "chg_20d": 2.68,
-      "chg_ytd": 4.93,
+      "price": 36.83,
+      "change_percent": 0.08,
+      "chg_5d": 0.46,
+      "chg_20d": 3.66,
+      "chg_ytd": 0.44,
       "market_name": "上海主板",
       "researchers": [
         "止疼片"
@@ -1927,11 +1927,11 @@
     "中船防务": {
       "code": "sh600685",
       "name": "中船防务",
-      "price": 23.52,
-      "change_percent": 1.95,
-      "chg_5d": -4.27,
-      "chg_20d": -2.85,
-      "chg_ytd": -10.13,
+      "price": 23.8,
+      "change_percent": 1.19,
+      "chg_5d": -3.05,
+      "chg_20d": -0.29,
+      "chg_ytd": -11.43,
       "market_name": "上海主板",
       "researchers": [
         "止疼片"
@@ -1941,11 +1941,11 @@
     "招商轮船": {
       "code": "sh601872",
       "name": "招商轮船",
-      "price": 15.65,
-      "change_percent": 1.89,
-      "chg_5d": 4.61,
-      "chg_20d": -1.51,
-      "chg_ytd": -6.96,
+      "price": 15.95,
+      "change_percent": 1.92,
+      "chg_5d": 4.66,
+      "chg_20d": -1.6,
+      "chg_ytd": -16.27,
       "market_name": "上海主板",
       "researchers": [
         "止疼片",
@@ -1958,10 +1958,10 @@
       "code": "sh601975",
       "name": "招商南油",
       "price": 3.55,
-      "change_percent": 2.31,
-      "chg_5d": 1.43,
-      "chg_20d": -2.47,
-      "chg_ytd": -19.68,
+      "change_percent": 0.0,
+      "chg_5d": 0.85,
+      "chg_20d": -4.05,
+      "chg_ytd": -21.98,
       "market_name": "上交所",
       "researchers": [
         "止疼片"
@@ -1971,11 +1971,11 @@
     "中远海能": {
       "code": "sh600026",
       "name": "中远海能",
-      "price": 17.45,
-      "change_percent": 3.25,
-      "chg_5d": 5.82,
-      "chg_20d": 2.47,
-      "chg_ytd": -5.62,
+      "price": 17.65,
+      "change_percent": 1.15,
+      "chg_5d": 5.63,
+      "chg_20d": 0.91,
+      "chg_ytd": -11.57,
       "market_name": "上海主板",
       "researchers": [
         "止疼片",
@@ -1988,11 +1988,11 @@
     "心动公司": {
       "code": "hk02400",
       "name": "心动公司",
-      "price": 44.3,
-      "change_percent": -7.01,
-      "chg_5d": 8.1,
-      "chg_20d": 13.42,
-      "chg_ytd": -1.56,
+      "price": 43.3,
+      "change_percent": -2.26,
+      "chg_5d": -3.73,
+      "chg_20d": 13.47,
+      "chg_ytd": -1.59,
       "market_name": "港股",
       "researchers": [
         "逸修1",
@@ -2003,11 +2003,11 @@
     "网易": {
       "code": "hk09999",
       "name": "网易",
-      "price": 173.8,
-      "change_percent": -1.31,
-      "chg_5d": 4.7,
-      "chg_20d": 3.7,
-      "chg_ytd": -6.76,
+      "price": 174.4,
+      "change_percent": 0.35,
+      "chg_5d": 3.75,
+      "chg_20d": 4.87,
+      "chg_ytd": -6.03,
       "market_name": "港股",
       "researchers": [
         "逸修1",
@@ -2019,8 +2019,8 @@
     "拼多多": {
       "code": "usPDD",
       "name": "拼多多",
-      "price": 89.34,
-      "change_percent": -0.88,
+      "price": 88.15,
+      "change_percent": -1.33,
       "chg_5d": 0,
       "chg_20d": 0,
       "chg_ytd": 0,
@@ -2036,11 +2036,11 @@
     "哔哩哔哩-W": {
       "code": "hk09626",
       "name": "哔哩哔哩-W",
-      "price": 98.15,
-      "change_percent": -3.4,
-      "chg_5d": 0.05,
-      "chg_20d": 2.67,
-      "chg_ytd": -22.29,
+      "price": 95.15,
+      "change_percent": -3.06,
+      "chg_5d": -7.26,
+      "chg_20d": 0.9,
+      "chg_ytd": -26.81,
       "market_name": "港股",
       "researchers": [
         "逸修1",
@@ -2051,8 +2051,8 @@
     "Unity": {
       "code": "usU",
       "name": "Unity Software Inc.",
-      "price": 53.79,
-      "change_percent": 0.56,
+      "price": 53.56,
+      "change_percent": -0.43,
       "chg_5d": 0,
       "chg_20d": 0,
       "chg_ytd": 0,
@@ -2065,11 +2065,11 @@
     "华润电力": {
       "code": "hk00836",
       "name": "华润电力",
-      "price": 20.18,
-      "change_percent": 0.5,
-      "chg_5d": 4.02,
-      "chg_20d": 2.64,
-      "chg_ytd": 10.39,
+      "price": 20.14,
+      "change_percent": -0.2,
+      "chg_5d": 4.19,
+      "chg_20d": 2.6,
+      "chg_ytd": 9.52,
       "market_name": "港股",
       "researchers": [
         "山行"
@@ -2079,11 +2079,11 @@
     "中国有色矿业": {
       "code": "hk01258",
       "name": "中国有色矿业",
-      "price": 9.61,
-      "change_percent": -1.49,
-      "chg_5d": -3.27,
-      "chg_20d": -7.95,
-      "chg_ytd": -27.36,
+      "price": 9.715,
+      "change_percent": 1.09,
+      "chg_5d": 0.78,
+      "chg_20d": -8.52,
+      "chg_ytd": -22.28,
       "market_name": "港股",
       "researchers": [
         "山行"
@@ -2093,11 +2093,11 @@
     "格力电器": {
       "code": "sz000651",
       "name": "格力电器",
-      "price": 39.35,
-      "change_percent": -0.58,
-      "chg_5d": 0.25,
-      "chg_20d": -1.62,
-      "chg_ytd": 13.3,
+      "price": 39.7,
+      "change_percent": 0.89,
+      "chg_5d": 0.81,
+      "chg_20d": -1.05,
+      "chg_ytd": 12.78,
       "market_name": "深圳主板",
       "researchers": [
         "山行",
@@ -2109,11 +2109,11 @@
     "招商蛇口": {
       "code": "sz001979",
       "name": "招商蛇口",
-      "price": 7.86,
-      "change_percent": 0.26,
-      "chg_5d": 2.08,
-      "chg_20d": 6.36,
-      "chg_ytd": 9.93,
+      "price": 7.78,
+      "change_percent": -1.02,
+      "chg_5d": -2.14,
+      "chg_20d": 3.46,
+      "chg_ytd": 8.66,
       "market_name": "深圳主板",
       "researchers": [
         "修身德真"
@@ -2123,11 +2123,11 @@
     "保利发展": {
       "code": "sh600048",
       "name": "保利发展",
-      "price": 5.38,
-      "change_percent": 1.89,
-      "chg_5d": -0.37,
-      "chg_20d": 5.7,
-      "chg_ytd": 10.25,
+      "price": 5.32,
+      "change_percent": -1.12,
+      "chg_5d": -3.27,
+      "chg_20d": 1.33,
+      "chg_ytd": 7.47,
       "market_name": "上海主板",
       "researchers": [
         "修身德真"
@@ -2137,11 +2137,11 @@
     "越秀地产": {
       "code": "hk00123",
       "name": "越秀地产",
-      "price": 2.72,
-      "change_percent": -1.63,
-      "chg_5d": -1.63,
-      "chg_20d": 0.18,
-      "chg_ytd": -23.6,
+      "price": 2.715,
+      "change_percent": -0.18,
+      "chg_5d": -1.09,
+      "chg_20d": -1.27,
+      "chg_ytd": -21.76,
       "market_name": "港股",
       "researchers": [
         "修身德真"
@@ -2151,11 +2151,11 @@
     "中国海外发展": {
       "code": "hk00688",
       "name": "中国海外发展",
-      "price": 10.92,
-      "change_percent": -0.09,
-      "chg_5d": 2.06,
-      "chg_20d": -0.18,
-      "chg_ytd": -16.0,
+      "price": 10.94,
+      "change_percent": 0.18,
+      "chg_5d": 2.53,
+      "chg_20d": -1.71,
+      "chg_ytd": -14.53,
       "market_name": "港股",
       "researchers": [
         "修身德真"
@@ -2165,11 +2165,11 @@
     "华润置地": {
       "code": "hk01109",
       "name": "华润置地",
-      "price": 26.78,
-      "change_percent": -0.37,
-      "chg_5d": 1.36,
-      "chg_20d": -4.43,
-      "chg_ytd": -12.94,
+      "price": 26.86,
+      "change_percent": 0.3,
+      "chg_5d": 2.6,
+      "chg_20d": -5.22,
+      "chg_ytd": -13.02,
       "market_name": "港股",
       "researchers": [
         "修身德真"
@@ -2179,11 +2179,11 @@
     "伊泰B股": {
       "code": "sh900948",
       "name": "伊泰Ｂ股",
-      "price": 2.869,
-      "change_percent": -3.63,
-      "chg_5d": -4.72,
-      "chg_20d": 1.63,
-      "chg_ytd": 20.6,
+      "price": 2.958,
+      "change_percent": 3.1,
+      "chg_5d": -1.83,
+      "chg_20d": 3.07,
+      "chg_ytd": 20.49,
       "market_name": "上海主板",
       "researchers": [
         "STH",
@@ -2194,11 +2194,11 @@
     "五粮液": {
       "code": "sz000858",
       "name": "五 粮 液",
-      "price": 74.97,
-      "change_percent": -0.94,
-      "chg_5d": -0.2,
-      "chg_20d": 3.84,
-      "chg_ytd": 2.81,
+      "price": 75.52,
+      "change_percent": 0.73,
+      "chg_5d": -1.1,
+      "chg_20d": 4.92,
+      "chg_ytd": 2.65,
       "market_name": "深圳主板",
       "researchers": [
         "STH"
@@ -2208,11 +2208,11 @@
     "力量发展": {
       "code": "hk01277",
       "name": "力量发展",
-      "price": 1.75,
-      "change_percent": -1.69,
-      "chg_5d": 8.7,
-      "chg_20d": 11.11,
-      "chg_ytd": 11.46,
+      "price": 1.775,
+      "change_percent": 1.43,
+      "chg_5d": 8.23,
+      "chg_20d": 13.78,
+      "chg_ytd": 12.34,
       "market_name": "港股",
       "researchers": [
         "自然而然vieq"
@@ -2222,11 +2222,11 @@
     "盛屯矿业": {
       "code": "sh600711",
       "name": "盛屯矿业",
-      "price": 7.62,
-      "change_percent": -1.3,
-      "chg_5d": -3.91,
-      "chg_20d": -2.06,
-      "chg_ytd": -40.0,
+      "price": 7.53,
+      "change_percent": -1.18,
+      "chg_5d": -4.68,
+      "chg_20d": -3.09,
+      "chg_ytd": -43.55,
       "market_name": "上海主板",
       "researchers": [
         "自然而然vieq"
@@ -2236,11 +2236,11 @@
     "蒙古焦煤": {
       "code": "hk00975",
       "name": "蒙古焦煤",
-      "price": 6.845,
-      "change_percent": -3.59,
-      "chg_5d": -0.94,
-      "chg_20d": 2.16,
-      "chg_ytd": 4.34,
+      "price": 6.75,
+      "change_percent": -1.39,
+      "chg_5d": -4.53,
+      "chg_20d": 1.12,
+      "chg_ytd": 5.47,
       "market_name": "港股",
       "researchers": [
         "自然而然vieq"
@@ -2251,9 +2251,9 @@
       "code": "hk01890",
       "name": "中国科培",
       "price": 0.51,
-      "change_percent": -4.67,
-      "chg_5d": -5.56,
-      "chg_20d": -33.33,
+      "change_percent": 0.0,
+      "chg_5d": -7.27,
+      "chg_20d": -32.45,
       "chg_ytd": -37.04,
       "market_name": "港股",
       "researchers": [
@@ -2264,11 +2264,11 @@
     "AMR (Alpha Metallurgical)": {
       "code": "usAMR",
       "name": "Alpha Metallurgical Resources, Inc.",
-      "price": 150.17,
-      "change_percent": -0.76,
-      "chg_5d": 2369.9,
-      "chg_20d": 2369.9,
-      "chg_ytd": 0.13,
+      "price": 151.42,
+      "change_percent": 0.83,
+      "chg_5d": 2390.46,
+      "chg_20d": 2390.46,
+      "chg_ytd": 0.96,
       "market_name": "美股",
       "researchers": [
         "亲爱的阿兰"
@@ -2278,11 +2278,11 @@
     "嘉友国际": {
       "code": "sh603871",
       "name": "嘉友国际",
-      "price": 12.69,
-      "change_percent": 0.16,
-      "chg_5d": 2.34,
-      "chg_20d": 4.96,
-      "chg_ytd": 19.72,
+      "price": 12.43,
+      "change_percent": -2.05,
+      "chg_5d": -1.11,
+      "chg_20d": 2.22,
+      "chg_ytd": 15.52,
       "market_name": "上海主板",
       "researchers": [
         "亲爱的阿兰"
@@ -2292,11 +2292,11 @@
     "科达制造": {
       "code": "sh600499",
       "name": "科达制造",
-      "price": 12.94,
-      "change_percent": 1.97,
-      "chg_5d": -2.71,
-      "chg_20d": -0.77,
-      "chg_ytd": -10.57,
+      "price": 12.64,
+      "change_percent": -2.32,
+      "chg_5d": -5.39,
+      "chg_20d": -0.63,
+      "chg_ytd": -17.87,
       "market_name": "上海主板",
       "researchers": [
         "亲爱的阿兰"
@@ -2306,11 +2306,11 @@
     "华新建材": {
       "code": "sh600801",
       "name": "华新建材",
-      "price": 29.64,
-      "change_percent": 1.13,
-      "chg_5d": 8.49,
-      "chg_20d": 9.74,
-      "chg_ytd": 65.13,
+      "price": 29.25,
+      "change_percent": -1.32,
+      "chg_5d": 4.5,
+      "chg_20d": 11.47,
+      "chg_ytd": 59.66,
       "market_name": "上海主板",
       "researchers": [
         "亲爱的阿兰"
@@ -2320,8 +2320,8 @@
     "Veeva Systems": {
       "code": "usVEEV",
       "name": "Veeva Systems Inc.",
-      "price": 277.66,
-      "change_percent": 1.2,
+      "price": 277.2,
+      "change_percent": -0.17,
       "chg_5d": 0,
       "chg_20d": 0,
       "chg_ytd": 0,
@@ -2334,11 +2334,11 @@
     "中国石油": {
       "code": "sh601857",
       "name": "中国石油",
-      "price": 12.89,
-      "change_percent": 1.82,
-      "chg_5d": 4.88,
-      "chg_20d": 3.7,
-      "chg_ytd": 41.96,
+      "price": 12.8,
+      "change_percent": -0.7,
+      "chg_5d": 1.83,
+      "chg_20d": 1.99,
+      "chg_ytd": 39.59,
       "market_name": "上海主板",
       "researchers": [
         "亲爱的阿兰",
@@ -2350,11 +2350,11 @@
     "新华保险": {
       "code": "sh601336",
       "name": "新华保险",
-      "price": 51.8,
-      "change_percent": -0.92,
-      "chg_5d": -0.25,
-      "chg_20d": -5.08,
-      "chg_ytd": -4.09,
+      "price": 52.01,
+      "change_percent": 0.41,
+      "chg_5d": -0.17,
+      "chg_20d": -1.85,
+      "chg_ytd": -14.75,
       "market_name": "上海主板",
       "researchers": [
         "润哥"
@@ -2364,11 +2364,11 @@
     "金诚信": {
       "code": "sh603979",
       "name": "金诚信",
-      "price": 45.29,
-      "change_percent": -1.48,
-      "chg_5d": -4.03,
-      "chg_20d": -8.13,
-      "chg_ytd": -37.22,
+      "price": 44.99,
+      "change_percent": -0.66,
+      "chg_5d": -3.52,
+      "chg_20d": -7.2,
+      "chg_ytd": -39.46,
       "market_name": "上海主板",
       "researchers": [
         "润哥"
@@ -2378,11 +2378,11 @@
     "华能国际电力股份": {
       "code": "hk00902",
       "name": "华能国际电力股份",
-      "price": 6.27,
-      "change_percent": 0.97,
-      "chg_5d": 1.87,
-      "chg_20d": 7.55,
-      "chg_ytd": 2.96,
+      "price": 6.23,
+      "change_percent": -0.64,
+      "chg_5d": 1.38,
+      "chg_20d": 7.97,
+      "chg_ytd": 7.41,
       "market_name": "港股",
       "researchers": [
         "超级鹿鼎公"
@@ -2392,11 +2392,11 @@
     "长江电力": {
       "code": "sh600900",
       "name": "长江电力",
-      "price": 31.12,
-      "change_percent": 0.68,
-      "chg_5d": 3.49,
-      "chg_20d": 0.29,
-      "chg_ytd": 20.29,
+      "price": 31.02,
+      "change_percent": -0.32,
+      "chg_5d": 1.57,
+      "chg_20d": -0.77,
+      "chg_ytd": 18.67,
       "market_name": "上海主板",
       "researchers": [
         "超级鹿鼎公",
@@ -2407,11 +2407,11 @@
     "云铝股份": {
       "code": "sz000807",
       "name": "云铝股份",
-      "price": 19.44,
-      "change_percent": 0.26,
-      "chg_5d": -3.62,
-      "chg_20d": -7.6,
-      "chg_ytd": -15.73,
+      "price": 19.2,
+      "change_percent": -1.23,
+      "chg_5d": -5.33,
+      "chg_20d": -9.31,
+      "chg_ytd": -22.11,
       "market_name": "深圳主板",
       "researchers": [
         "超级鹿鼎公",
@@ -2423,11 +2423,11 @@
     "神火股份": {
       "code": "sz000933",
       "name": "神火股份",
-      "price": 20.62,
-      "change_percent": 0.39,
-      "chg_5d": -2.92,
-      "chg_20d": -4.76,
-      "chg_ytd": -13.36,
+      "price": 20.45,
+      "change_percent": -0.82,
+      "chg_5d": -4.48,
+      "chg_20d": -6.49,
+      "chg_ytd": -17.54,
       "market_name": "深圳主板",
       "researchers": [
         "超级鹿鼎公",
@@ -2439,11 +2439,11 @@
     "宝丰能源": {
       "code": "sh600989",
       "name": "宝丰能源",
-      "price": 21.72,
-      "change_percent": 1.31,
-      "chg_5d": 1.45,
-      "chg_20d": 5.44,
-      "chg_ytd": 2.94,
+      "price": 21.43,
+      "change_percent": -1.34,
+      "chg_5d": -0.65,
+      "chg_20d": 3.23,
+      "chg_ytd": -2.5,
       "market_name": "上海主板",
       "researchers": [
         "超级鹿鼎公"
@@ -2453,11 +2453,11 @@
     "山煤国际": {
       "code": "sh600546",
       "name": "山煤国际",
-      "price": 11.05,
-      "change_percent": 0.73,
-      "chg_5d": -1.07,
-      "chg_20d": 4.05,
-      "chg_ytd": -7.61,
+      "price": 10.82,
+      "change_percent": -2.08,
+      "chg_5d": -3.31,
+      "chg_20d": 1.03,
+      "chg_ytd": -10.5,
       "market_name": "上海主板",
       "researchers": [
         "超级鹿鼎公",
@@ -2468,11 +2468,11 @@
     "晋控煤业": {
       "code": "sh601001",
       "name": "晋控煤业",
-      "price": 17.0,
-      "change_percent": 0.06,
-      "chg_5d": 0.59,
-      "chg_20d": 18.72,
-      "chg_ytd": -6.85,
+      "price": 16.76,
+      "change_percent": -1.41,
+      "chg_5d": -1.59,
+      "chg_20d": 13.24,
+      "chg_ytd": -9.45,
       "market_name": "上交所",
       "researchers": [
         "超级鹿鼎公"
@@ -2482,8 +2482,8 @@
     "腾讯音乐（TME）": {
       "code": "usTME",
       "name": "腾讯音乐",
-      "price": 10.33,
-      "change_percent": -2.55,
+      "price": 10.19,
+      "change_percent": -1.36,
       "chg_5d": 0,
       "chg_20d": 0,
       "chg_ytd": 0,
@@ -2496,11 +2496,11 @@
     "超盈国际": {
       "code": "hk02111",
       "name": "超盈国际控股",
-      "price": 2.355,
-      "change_percent": -0.63,
-      "chg_5d": 1.29,
-      "chg_20d": 5.61,
-      "chg_ytd": -1.05,
+      "price": 2.375,
+      "change_percent": 0.85,
+      "chg_5d": 2.81,
+      "chg_20d": 3.26,
+      "chg_ytd": 1.06,
       "market_name": "港股",
       "researchers": [
         "達人知命"
@@ -2510,11 +2510,11 @@
     "大行科工": {
       "code": "hk02543",
       "name": "大行科工",
-      "price": 33.08,
-      "change_percent": -2.13,
-      "chg_5d": -3.22,
-      "chg_20d": 3.37,
-      "chg_ytd": 23.16,
+      "price": 33.02,
+      "change_percent": -0.18,
+      "chg_5d": -2.42,
+      "chg_20d": -0.84,
+      "chg_ytd": 21.4,
       "market_name": "港股",
       "researchers": [
         "達人知命"
@@ -2524,11 +2524,11 @@
     "德翔海运": {
       "code": "hk02510",
       "name": "德翔海运",
-      "price": 12.53,
-      "change_percent": 0.64,
-      "chg_5d": 4.16,
-      "chg_20d": 11.08,
-      "chg_ytd": 63.58,
+      "price": 12.9,
+      "change_percent": 2.95,
+      "chg_5d": 8.22,
+      "chg_20d": 9.23,
+      "chg_ytd": 66.45,
       "market_name": "港股",
       "researchers": [
         "達人知命"
@@ -2538,11 +2538,11 @@
     "腾讯音乐": {
       "code": "hk01698",
       "name": "腾讯音乐-SW",
-      "price": 41.56,
-      "change_percent": -0.81,
-      "chg_5d": 1.27,
-      "chg_20d": 6.84,
-      "chg_ytd": 27.72,
+      "price": 41.04,
+      "change_percent": -1.25,
+      "chg_5d": -0.15,
+      "chg_20d": -2.19,
+      "chg_ytd": 25.12,
       "market_name": "港股",
       "researchers": [
         "達人知命"
@@ -2552,11 +2552,11 @@
     "建滔集团": {
       "code": "hk00148",
       "name": "建滔集团",
-      "price": 33.66,
-      "change_percent": -2.72,
-      "chg_5d": -6.34,
-      "chg_20d": -12.93,
-      "chg_ytd": -74.31,
+      "price": 35.3,
+      "change_percent": 4.87,
+      "chg_5d": -2.11,
+      "chg_20d": -17.14,
+      "chg_ytd": -73.56,
       "market_name": "港股",
       "researchers": [
         "達人知命",
@@ -2567,11 +2567,11 @@
     "宏桥控股": {
       "code": "hk01378",
       "name": "中国宏桥",
-      "price": 16.68,
-      "change_percent": -2.17,
-      "chg_5d": -2.74,
-      "chg_20d": -3.53,
-      "chg_ytd": -25.07,
+      "price": 16.46,
+      "change_percent": -1.32,
+      "chg_5d": -3.74,
+      "chg_20d": -5.57,
+      "chg_ytd": -23.73,
       "market_name": "港股",
       "researchers": [
         "巍巍昆仑侠",
@@ -2582,11 +2582,11 @@
     "中国建筑国际": {
       "code": "hk03311",
       "name": "中国建筑国际",
-      "price": 9.045,
-      "change_percent": 1.06,
-      "chg_5d": 3.73,
-      "chg_20d": 11.19,
-      "chg_ytd": 23.9,
+      "price": 9.37,
+      "change_percent": 3.59,
+      "chg_5d": 7.64,
+      "chg_20d": 13.44,
+      "chg_ytd": 29.06,
       "market_name": "港股",
       "researchers": [
         "巍巍昆仑侠"
@@ -2596,11 +2596,11 @@
     "中国建筑": {
       "code": "sh601668",
       "name": "中国建筑",
-      "price": 4.8,
-      "change_percent": 1.69,
-      "chg_5d": 2.78,
-      "chg_20d": 5.73,
-      "chg_ytd": 10.6,
+      "price": 4.78,
+      "change_percent": -0.42,
+      "chg_5d": 1.06,
+      "chg_20d": 3.46,
+      "chg_ytd": 9.38,
       "market_name": "上海主板",
       "researchers": [
         "巍巍昆仑侠"
@@ -2610,11 +2610,11 @@
     "理士国际": {
       "code": "hk00842",
       "name": "理士国际",
-      "price": 0.625,
-      "change_percent": -0.79,
-      "chg_5d": -3.85,
-      "chg_20d": -4.58,
-      "chg_ytd": -40.48,
+      "price": 0.68,
+      "change_percent": 8.8,
+      "chg_5d": 4.62,
+      "chg_20d": 3.82,
+      "chg_ytd": -32.67,
       "market_name": "港股",
       "researchers": [
         "巍巍昆仑侠"
@@ -2624,11 +2624,11 @@
     "迈瑞医疗": {
       "code": "sz300760",
       "name": "迈瑞医疗",
-      "price": 183.08,
-      "change_percent": 0.55,
-      "chg_5d": 0.59,
-      "chg_20d": 2.57,
-      "chg_ytd": 33.31,
+      "price": 182.12,
+      "change_percent": -0.52,
+      "chg_5d": -0.78,
+      "chg_20d": 1.93,
+      "chg_ytd": 31.3,
       "market_name": "创业板",
       "researchers": [
         "巍巍昆仑侠"
@@ -2638,11 +2638,11 @@
     "贵州茅台": {
       "code": "sh600519",
       "name": "贵州茅台",
-      "price": 1528.0,
-      "change_percent": -0.23,
-      "chg_5d": 1.8,
-      "chg_20d": 6.12,
-      "chg_ytd": 31.65,
+      "price": 1532.0,
+      "change_percent": 0.26,
+      "chg_5d": 0.13,
+      "chg_20d": 5.26,
+      "chg_ytd": 29.24,
       "market_name": "上海主板",
       "researchers": [
         "巍巍昆仑侠",
@@ -2655,11 +2655,11 @@
     "分众传媒": {
       "code": "sz002027",
       "name": "分众传媒",
-      "price": 5.6,
-      "change_percent": -0.71,
-      "chg_5d": 0.18,
-      "chg_20d": 6.46,
-      "chg_ytd": 17.65,
+      "price": 5.51,
+      "change_percent": -1.61,
+      "chg_5d": -2.3,
+      "chg_20d": 3.96,
+      "chg_ytd": 14.79,
       "market_name": "深圳主板",
       "researchers": [
         "巍巍昆仑侠",
@@ -2670,11 +2670,11 @@
     "华安证券": {
       "code": "sh600909",
       "name": "华安证券",
-      "price": 6.52,
-      "change_percent": 0.15,
-      "chg_5d": -1.21,
-      "chg_20d": -2.98,
-      "chg_ytd": -26.58,
+      "price": 6.56,
+      "change_percent": 0.61,
+      "chg_5d": 0.46,
+      "chg_20d": 0.0,
+      "chg_ytd": -30.29,
       "market_name": "上海主板",
       "researchers": [
         "静安一朵花"
@@ -2684,11 +2684,11 @@
     "航发控制": {
       "code": "sz000738",
       "name": "航发控制",
-      "price": 15.25,
-      "change_percent": 2.69,
-      "chg_5d": -1.74,
-      "chg_20d": -2.62,
-      "chg_ytd": -18.49,
+      "price": 15.28,
+      "change_percent": 0.2,
+      "chg_5d": -0.2,
+      "chg_20d": -1.42,
+      "chg_ytd": -19.24,
       "market_name": "深圳主板",
       "researchers": [
         "静安一朵花"
@@ -2698,11 +2698,11 @@
     "中创智领": {
       "code": "sh601717",
       "name": "中创智领",
-      "price": 16.38,
-      "change_percent": 3.41,
-      "chg_5d": 4.66,
-      "chg_20d": 4.07,
-      "chg_ytd": 2.37,
+      "price": 16.47,
+      "change_percent": 0.55,
+      "chg_5d": 4.37,
+      "chg_20d": 4.84,
+      "chg_ytd": 2.74,
       "market_name": "上海主板",
       "researchers": [
         "静安一朵花"
@@ -2712,11 +2712,11 @@
     "菜百股份": {
       "code": "sh605599",
       "name": "菜百股份",
-      "price": 15.7,
-      "change_percent": -2.48,
-      "chg_5d": -6.49,
-      "chg_20d": -0.63,
-      "chg_ytd": 8.2,
+      "price": 15.47,
+      "change_percent": -1.46,
+      "chg_5d": -9.16,
+      "chg_20d": -1.46,
+      "chg_ytd": 6.18,
       "market_name": "上海主板",
       "researchers": [
         "静安一朵花"
@@ -2726,11 +2726,11 @@
     "常熟银行": {
       "code": "sh601128",
       "name": "常熟银行",
-      "price": 6.19,
-      "change_percent": -0.32,
-      "chg_5d": 0.49,
-      "chg_20d": -0.96,
-      "chg_ytd": 1.98,
+      "price": 6.23,
+      "change_percent": 0.65,
+      "chg_5d": -0.32,
+      "chg_20d": -0.95,
+      "chg_ytd": 3.49,
       "market_name": "上海主板",
       "researchers": [
         "静安一朵花",
@@ -2741,11 +2741,11 @@
     "芭田股份": {
       "code": "sz002170",
       "name": "芭田股份",
-      "price": 10.24,
-      "change_percent": 0.2,
-      "chg_5d": 2.09,
-      "chg_20d": 7.0,
-      "chg_ytd": -3.85,
+      "price": 10.22,
+      "change_percent": -0.2,
+      "chg_5d": 0.49,
+      "chg_20d": 7.13,
+      "chg_ytd": -10.19,
       "market_name": "A股",
       "researchers": [
         "静安一朵花"
@@ -2755,11 +2755,11 @@
     "中国海油": {
       "code": "sh600938",
       "name": "中国海油",
-      "price": 31.14,
-      "change_percent": 1.01,
-      "chg_5d": 4.92,
-      "chg_20d": 0.84,
-      "chg_ytd": 4.29,
+      "price": 31.09,
+      "change_percent": -0.16,
+      "chg_5d": 3.02,
+      "chg_20d": 0.61,
+      "chg_ytd": 7.13,
       "market_name": "上海主板",
       "researchers": [
         "静安一朵花"
@@ -2769,11 +2769,11 @@
     "香港交易所": {
       "code": "hk00388",
       "name": "香港交易所",
-      "price": 355.0,
-      "change_percent": -0.95,
-      "chg_5d": 0.97,
-      "chg_20d": -2.31,
-      "chg_ytd": -4.77,
+      "price": 357.4,
+      "change_percent": 0.68,
+      "chg_5d": 1.19,
+      "chg_20d": -3.67,
+      "chg_ytd": -3.46,
       "market_name": "港股",
       "researchers": [
         "静安一朵花"
@@ -2783,11 +2783,11 @@
     "重庆银行": {
       "code": "sh601963",
       "name": "重庆银行",
-      "price": 10.58,
-      "change_percent": -0.19,
-      "chg_5d": 2.82,
-      "chg_20d": -1.12,
-      "chg_ytd": -0.19,
+      "price": 10.77,
+      "change_percent": 1.8,
+      "chg_5d": 4.26,
+      "chg_20d": 0.19,
+      "chg_ytd": 2.96,
       "market_name": "上海主板",
       "researchers": [
         "静安一朵花"
@@ -2797,11 +2797,11 @@
     "苏威孚B": {
       "code": "sz200581",
       "name": "苏威孚Ｂ",
-      "price": 12.14,
-      "change_percent": -0.65,
-      "chg_5d": -1.7,
-      "chg_20d": -0.41,
-      "chg_ytd": 1.25,
+      "price": 12.16,
+      "change_percent": 0.16,
+      "chg_5d": -1.38,
+      "chg_20d": -0.25,
+      "chg_ytd": 0.91,
       "market_name": "深市B股",
       "researchers": [
         "静安一朵花"
@@ -2811,11 +2811,11 @@
     "藏格矿业": {
       "code": "sz000408",
       "name": "藏格矿业",
-      "price": 63.68,
-      "change_percent": -2.63,
-      "chg_5d": 2.41,
-      "chg_20d": 1.08,
-      "chg_ytd": -14.52,
+      "price": 63.39,
+      "change_percent": -0.46,
+      "chg_5d": 1.28,
+      "chg_20d": 1.91,
+      "chg_ytd": -18.62,
       "market_name": "深圳主板",
       "researchers": [
         "金哥777",
@@ -2826,11 +2826,11 @@
     "西部矿业": {
       "code": "sh601168",
       "name": "西部矿业",
-      "price": 25.73,
-      "change_percent": -0.69,
-      "chg_5d": -0.54,
-      "chg_20d": -0.89,
-      "chg_ytd": -17.8,
+      "price": 25.4,
+      "change_percent": -1.28,
+      "chg_5d": -1.09,
+      "chg_20d": -2.19,
+      "chg_ytd": -22.49,
       "market_name": "上海主板",
       "researchers": [
         "金哥777",
@@ -2841,11 +2841,11 @@
     "海螺创业": {
       "code": "hk00586",
       "name": "海螺创业",
-      "price": 7.15,
-      "change_percent": -0.28,
-      "chg_5d": 0.7,
-      "chg_20d": 0.78,
-      "chg_ytd": -25.52,
+      "price": 7.075,
+      "change_percent": -1.05,
+      "chg_5d": 0.57,
+      "chg_20d": -0.21,
+      "chg_ytd": -28.89,
       "market_name": "港股",
       "researchers": [
         "狂暴干饭食兔君"
@@ -2856,10 +2856,10 @@
       "code": "hk01024",
       "name": "快手-W",
       "price": 22.12,
-      "change_percent": -4.66,
-      "chg_5d": 3.75,
-      "chg_20d": 5.53,
-      "chg_ytd": -48.82,
+      "change_percent": 0.0,
+      "chg_5d": -7.68,
+      "chg_20d": 5.74,
+      "chg_ytd": -48.27,
       "market_name": "港股",
       "researchers": [
         "狂暴干饭食兔君"
@@ -2869,11 +2869,11 @@
     "神威药业": {
       "code": "hk02877",
       "name": "神威药业",
-      "price": 8.725,
-      "change_percent": -1.08,
-      "chg_5d": -0.4,
-      "chg_20d": 4.87,
-      "chg_ytd": 14.8,
+      "price": 8.685,
+      "change_percent": -0.46,
+      "chg_5d": 0.58,
+      "chg_20d": 4.76,
+      "chg_ytd": 13.23,
       "market_name": "港股",
       "researchers": [
         "狂暴干饭食兔君"
@@ -2883,11 +2883,11 @@
     "创维集团": {
       "code": "hk00751",
       "name": "创维集团",
-      "price": 3.42,
-      "change_percent": 13.06,
-      "chg_5d": 14.38,
-      "chg_20d": 1.63,
-      "chg_ytd": -25.81,
+      "price": 3.365,
+      "change_percent": -1.61,
+      "chg_5d": 13.68,
+      "chg_20d": 3.7,
+      "chg_ytd": -24.89,
       "market_name": "港股",
       "researchers": [
         "狂暴干饭食兔君"
@@ -2897,11 +2897,11 @@
     "江苏银行": {
       "code": "sh600919",
       "name": "江苏银行",
-      "price": 13.4,
-      "change_percent": 0.0,
-      "chg_5d": 1.59,
-      "chg_20d": -1.11,
-      "chg_ytd": 22.37,
+      "price": 13.73,
+      "change_percent": 2.46,
+      "chg_5d": 2.46,
+      "chg_20d": -0.22,
+      "chg_ytd": 25.05,
       "market_name": "上海主板",
       "researchers": [
         "摸索fhy",
@@ -2912,11 +2912,11 @@
     "成都银行": {
       "code": "sh601838",
       "name": "成都银行",
-      "price": 21.4,
-      "change_percent": 0.94,
-      "chg_5d": 4.14,
-      "chg_20d": 2.44,
-      "chg_ytd": 25.51,
+      "price": 21.71,
+      "change_percent": 1.45,
+      "chg_5d": 4.22,
+      "chg_20d": 3.14,
+      "chg_ytd": 28.23,
       "market_name": "上海主板",
       "researchers": [
         "摸索fhy",
@@ -2927,11 +2927,11 @@
     "南京银行": {
       "code": "sh601009",
       "name": "南京银行",
-      "price": 13.13,
-      "change_percent": 0.54,
-      "chg_5d": 3.22,
-      "chg_20d": 0.15,
-      "chg_ytd": 25.53,
+      "price": 13.19,
+      "change_percent": 0.46,
+      "chg_5d": 2.65,
+      "chg_20d": -0.15,
+      "chg_ytd": 25.38,
       "market_name": "上海主板",
       "researchers": [
         "摸索fhy"
@@ -2942,10 +2942,10 @@
       "code": "sh601688",
       "name": "华泰证券",
       "price": 16.66,
-      "change_percent": -0.06,
-      "chg_5d": -1.36,
-      "chg_20d": -5.66,
-      "chg_ytd": -11.95,
+      "change_percent": 0.0,
+      "chg_5d": -1.65,
+      "chg_20d": -4.09,
+      "chg_ytd": -19.2,
       "market_name": "上海主板",
       "researchers": [
         "摸索fhy"
@@ -2955,11 +2955,11 @@
     "雅戈尔": {
       "code": "sh600177",
       "name": "雅戈尔",
-      "price": 9.44,
-      "change_percent": -0.11,
-      "chg_5d": 0.43,
-      "chg_20d": 4.31,
-      "chg_ytd": 32.58,
+      "price": 9.42,
+      "change_percent": -0.21,
+      "chg_5d": 1.51,
+      "chg_20d": 1.95,
+      "chg_ytd": 29.4,
       "market_name": "上海主板",
       "researchers": [
         "摸索fhy"
@@ -2969,11 +2969,11 @@
     "苏农银行": {
       "code": "sh603323",
       "name": "苏农银行",
-      "price": 4.44,
-      "change_percent": -0.45,
-      "chg_5d": 0.0,
-      "chg_20d": -0.22,
-      "chg_ytd": 10.17,
+      "price": 4.46,
+      "change_percent": 0.45,
+      "chg_5d": -0.22,
+      "chg_20d": 0.45,
+      "chg_ytd": 10.4,
       "market_name": "上海主板",
       "researchers": [
         "摸索fhy"
@@ -2983,11 +2983,11 @@
     "西安银行": {
       "code": "sh600928",
       "name": "西安银行",
-      "price": 3.64,
-      "change_percent": 0.28,
-      "chg_5d": 0.83,
-      "chg_20d": -2.15,
-      "chg_ytd": 10.98,
+      "price": 3.69,
+      "change_percent": 1.37,
+      "chg_5d": 1.65,
+      "chg_20d": -0.27,
+      "chg_ytd": 11.48,
       "market_name": "上海主板",
       "researchers": [
         "摸索fhy"
@@ -2997,11 +2997,11 @@
     "苏州银行": {
       "code": "sz002966",
       "name": "苏州银行",
-      "price": 9.64,
-      "change_percent": 0.31,
-      "chg_5d": 3.43,
-      "chg_20d": -0.21,
-      "chg_ytd": 31.51,
+      "price": 9.66,
+      "change_percent": 0.21,
+      "chg_5d": 1.68,
+      "chg_20d": -0.31,
+      "chg_ytd": 32.69,
       "market_name": "A股",
       "researchers": [
         "摸索fhy"
@@ -3011,11 +3011,11 @@
     "科创50": {
       "code": "sh000688",
       "name": "科创50",
-      "price": 1212.07,
-      "change_percent": -1.83,
-      "chg_5d": -8.87,
-      "chg_20d": -14.76,
-      "chg_ytd": -36.95,
+      "price": 1216.62,
+      "change_percent": 0.38,
+      "chg_5d": -4.98,
+      "chg_20d": -11.3,
+      "chg_ytd": -36.94,
       "market_name": "指数",
       "researchers": [
         "摸索fhy"
@@ -3025,11 +3025,11 @@
     "联讯仪器": {
       "code": "sh688808",
       "name": "联讯仪器",
-      "price": 598.0,
-      "change_percent": 1.01,
-      "chg_5d": -20.83,
-      "chg_20d": -28.35,
-      "chg_ytd": -62.5,
+      "price": 609.1,
+      "change_percent": 1.86,
+      "chg_5d": -7.15,
+      "chg_20d": -21.69,
+      "chg_ytd": -63.93,
       "market_name": "科创板",
       "researchers": [
         "摸索fhy"
@@ -3039,11 +3039,11 @@
     "五矿资源": {
       "code": "hk01208",
       "name": "五矿资源",
-      "price": 5.66,
-      "change_percent": -3.9,
-      "chg_5d": -3.99,
-      "chg_20d": -3.58,
-      "chg_ytd": -26.01,
+      "price": 5.695,
+      "change_percent": 0.62,
+      "chg_5d": -1.64,
+      "chg_20d": -5.63,
+      "chg_ytd": -22.52,
       "market_name": "港股",
       "researchers": [
         "愤怒的龙卷风"
@@ -3053,11 +3053,11 @@
     "立讯精密": {
       "code": "sz002475",
       "name": "立讯精密",
-      "price": 45.07,
-      "change_percent": -4.23,
-      "chg_5d": -9.37,
-      "chg_20d": -11.56,
-      "chg_ytd": -35.97,
+      "price": 45.9,
+      "change_percent": 1.84,
+      "chg_5d": -5.73,
+      "chg_20d": -8.14,
+      "chg_ytd": -32.58,
       "market_name": "深圳主板",
       "researchers": [
         "愤怒的龙卷风"
@@ -3067,11 +3067,11 @@
     "中金黄金": {
       "code": "sh600489",
       "name": "中金黄金",
-      "price": 18.78,
-      "change_percent": -2.19,
-      "chg_5d": -2.8,
-      "chg_20d": 5.39,
-      "chg_ytd": -9.54,
+      "price": 19.16,
+      "change_percent": 2.02,
+      "chg_5d": -0.31,
+      "chg_20d": 6.92,
+      "chg_ytd": -11.46,
       "market_name": "上海主板",
       "researchers": [
         "愤怒的龙卷风"
@@ -3081,11 +3081,11 @@
     "江西铜业": {
       "code": "sh600362",
       "name": "江西铜业",
-      "price": 28.35,
-      "change_percent": -0.67,
-      "chg_5d": -3.96,
-      "chg_20d": -6.06,
-      "chg_ytd": -45.76,
+      "price": 28.27,
+      "change_percent": -0.28,
+      "chg_5d": -2.89,
+      "chg_20d": -5.99,
+      "chg_ytd": -47.06,
       "market_name": "上海主板",
       "researchers": [
         "愤怒的龙卷风"
@@ -3095,11 +3095,11 @@
     "招金矿业": {
       "code": "hk01818",
       "name": "招金矿业",
-      "price": 15.43,
-      "change_percent": -5.1,
-      "chg_5d": -2.96,
-      "chg_20d": -2.65,
-      "chg_ytd": -15.13,
+      "price": 15.39,
+      "change_percent": -0.26,
+      "chg_5d": -0.52,
+      "chg_20d": -4.05,
+      "chg_ytd": -12.95,
       "market_name": "港股",
       "researchers": [
         "愤怒的龙卷风"
@@ -3109,11 +3109,11 @@
     "中国黄金国际": {
       "code": "hk02099",
       "name": "中国黄金国际",
-      "price": 138.8,
-      "change_percent": -2.8,
-      "chg_5d": -4.28,
-      "chg_20d": -6.66,
-      "chg_ytd": 6.77,
+      "price": 139.8,
+      "change_percent": 0.72,
+      "chg_5d": -1.48,
+      "chg_20d": -7.29,
+      "chg_ytd": 13.29,
       "market_name": "港股",
       "researchers": [
         "愤怒的龙卷风"
@@ -3123,11 +3123,11 @@
     "高争民爆": {
       "code": "sz002827",
       "name": "高争民爆",
-      "price": 47.49,
-      "change_percent": 3.26,
-      "chg_5d": -3.65,
-      "chg_20d": -8.04,
-      "chg_ytd": 88.83,
+      "price": 47.07,
+      "change_percent": -0.88,
+      "chg_5d": 0.0,
+      "chg_20d": -6.2,
+      "chg_ytd": 81.04,
       "market_name": "深圳主板",
       "researchers": [
         "愤怒的龙卷风"
@@ -3137,11 +3137,11 @@
     "中国铝业": {
       "code": "sh601600",
       "name": "中国铝业",
-      "price": 7.49,
-      "change_percent": -0.13,
-      "chg_5d": -3.1,
-      "chg_20d": -3.73,
-      "chg_ytd": -16.22,
+      "price": 7.42,
+      "change_percent": -0.93,
+      "chg_5d": -4.13,
+      "chg_20d": -4.99,
+      "chg_ytd": -20.64,
       "market_name": "上海主板",
       "researchers": [
         "愤怒的龙卷风"
@@ -3151,11 +3151,11 @@
     "金安国纪": {
       "code": "sz002636",
       "name": "金安国纪",
-      "price": 42.45,
-      "change_percent": 1.95,
-      "chg_5d": -14.9,
-      "chg_20d": -24.24,
-      "chg_ytd": -60.92,
+      "price": 42.88,
+      "change_percent": 1.01,
+      "chg_5d": -8.57,
+      "chg_20d": -23.52,
+      "chg_ytd": -61.4,
       "market_name": "深圳主板",
       "researchers": [
         "愤怒的龙卷风"
@@ -3165,11 +3165,11 @@
     "工业富联": {
       "code": "sh601138",
       "name": "工业富联",
-      "price": 35.2,
-      "change_percent": -0.45,
-      "chg_5d": -9.72,
-      "chg_20d": -23.13,
-      "chg_ytd": -54.54,
+      "price": 35.34,
+      "change_percent": 0.4,
+      "chg_5d": -5.56,
+      "chg_20d": -19.46,
+      "chg_ytd": -54.83,
       "market_name": "上海主板",
       "researchers": [
         "愤怒的龙卷风"
@@ -3179,11 +3179,11 @@
     "煌上煌": {
       "code": "sz002695",
       "name": "煌上煌",
-      "price": 7.11,
-      "change_percent": -1.8,
-      "chg_5d": -9.77,
-      "chg_20d": -8.85,
-      "chg_ytd": -37.63,
+      "price": 7.27,
+      "change_percent": 2.25,
+      "chg_5d": -8.09,
+      "chg_20d": -5.83,
+      "chg_ytd": -33.42,
       "market_name": "深圳主板",
       "researchers": [
         "愤怒的龙卷风"
@@ -3194,10 +3194,10 @@
       "code": "sh600176",
       "name": "中国巨石",
       "price": 25.6,
-      "change_percent": 2.36,
-      "chg_5d": -9.54,
-      "chg_20d": -18.08,
-      "chg_ytd": -52.3,
+      "change_percent": 0.0,
+      "chg_5d": -5.99,
+      "chg_20d": -16.88,
+      "chg_ytd": -56.73,
       "market_name": "上海主板",
       "researchers": [
         "愤怒的龙卷风"
@@ -3207,11 +3207,11 @@
     "亚钾国际": {
       "code": "sz000893",
       "name": "亚钾国际",
-      "price": 28.76,
+      "price": 25.88,
       "change_percent": -10.01,
-      "chg_5d": -10.79,
-      "chg_20d": -8.0,
-      "chg_ytd": -28.78,
+      "chg_5d": -20.71,
+      "chg_20d": -17.58,
+      "chg_ytd": -41.59,
       "market_name": "深圳主板",
       "researchers": [
         "愤怒的龙卷风"
@@ -3221,11 +3221,11 @@
     "华友钴业": {
       "code": "sh603799",
       "name": "华友钴业",
-      "price": 32.05,
-      "change_percent": -1.84,
-      "chg_5d": -5.29,
-      "chg_20d": -3.29,
-      "chg_ytd": -37.4,
+      "price": 31.19,
+      "change_percent": -2.68,
+      "chg_5d": -7.72,
+      "chg_20d": -8.21,
+      "chg_ytd": -43.56,
       "market_name": "上海主板",
       "researchers": [
         "愤怒的龙卷风"
@@ -3235,11 +3235,11 @@
     "九阳股份": {
       "code": "sz002242",
       "name": "九阳股份",
-      "price": 27.0,
-      "change_percent": -10.0,
-      "chg_5d": -23.77,
-      "chg_20d": -41.77,
-      "chg_ytd": 225.3,
+      "price": 26.2,
+      "change_percent": -2.96,
+      "chg_5d": -22.16,
+      "chg_20d": -37.22,
+      "chg_ytd": 213.4,
       "market_name": "深圳主板",
       "researchers": [
         "愤怒的龙卷风"
@@ -3249,11 +3249,11 @@
     "灵宝黄金": {
       "code": "hk03330",
       "name": "灵宝黄金",
-      "price": 13.54,
-      "change_percent": -6.23,
-      "chg_5d": -10.57,
-      "chg_20d": -5.45,
-      "chg_ytd": 4.64,
+      "price": 13.62,
+      "change_percent": 0.59,
+      "chg_5d": -6.0,
+      "chg_20d": -5.55,
+      "chg_ytd": 10.73,
       "market_name": "港股",
       "researchers": [
         "愤怒的龙卷风"
@@ -3263,11 +3263,11 @@
     "赤峰黄金": {
       "code": "sh600988",
       "name": "赤峰黄金",
-      "price": 31.75,
-      "change_percent": -2.76,
-      "chg_5d": -11.31,
-      "chg_20d": -16.29,
-      "chg_ytd": 4.68,
+      "price": 33.2,
+      "change_percent": 4.57,
+      "chg_5d": -4.46,
+      "chg_20d": -12.31,
+      "chg_ytd": 9.35,
       "market_name": "上海主板",
       "researchers": [
         "愤怒的龙卷风"
@@ -3277,11 +3277,11 @@
     "中远海特": {
       "code": "sh600428",
       "name": "中远海特",
-      "price": 13.64,
-      "change_percent": -0.94,
-      "chg_5d": 8.08,
-      "chg_20d": 15.99,
-      "chg_ytd": 80.9,
+      "price": 13.62,
+      "change_percent": -0.15,
+      "chg_5d": 4.37,
+      "chg_20d": 15.42,
+      "chg_ytd": 72.84,
       "market_name": "上海主板",
       "researchers": [
         "愤怒的龙卷风"
@@ -3291,11 +3291,11 @@
     "建滔积层板": {
       "code": "hk01888",
       "name": "建滔积层板",
-      "price": 20.12,
-      "change_percent": -4.01,
-      "chg_5d": -11.44,
-      "chg_20d": -16.03,
-      "chg_ytd": -77.03,
+      "price": 21.2,
+      "change_percent": 5.37,
+      "chg_5d": -6.69,
+      "chg_20d": -18.02,
+      "chg_ytd": -78.32,
       "market_name": "港股",
       "researchers": [
         "愤怒的龙卷风"
@@ -3305,11 +3305,11 @@
     "景旺电子": {
       "code": "sh603228",
       "name": "景旺电子",
-      "price": 48.29,
-      "change_percent": 1.71,
-      "chg_5d": -16.31,
-      "chg_20d": -29.77,
-      "chg_ytd": -40.54,
+      "price": 48.99,
+      "change_percent": 1.45,
+      "chg_5d": -8.09,
+      "chg_20d": -27.23,
+      "chg_ytd": -35.12,
       "market_name": "上海主板",
       "researchers": [
         "愤怒的龙卷风"
@@ -3319,11 +3319,11 @@
     "房地产": {
       "code": "sz000002",
       "name": "万  科Ａ",
-      "price": 2.45,
-      "change_percent": -3.16,
-      "chg_5d": -17.23,
-      "chg_20d": -14.34,
-      "chg_ytd": -18.87,
+      "price": 2.4,
+      "change_percent": -2.04,
+      "chg_5d": -17.53,
+      "chg_20d": -23.81,
+      "chg_ytd": -22.58,
       "market_name": "板块代表",
       "researchers": [
         "愤怒的龙卷风"
@@ -3333,11 +3333,11 @@
     "永新股份": {
       "code": "sz002014",
       "name": "永新股份",
-      "price": 13.32,
-      "change_percent": -1.77,
-      "chg_5d": 1.37,
-      "chg_20d": 13.85,
-      "chg_ytd": 33.6,
+      "price": 13.2,
+      "change_percent": -0.9,
+      "chg_5d": 1.93,
+      "chg_20d": 10.46,
+      "chg_ytd": 30.69,
       "market_name": "深圳主板",
       "researchers": [
         "终身黑白"
@@ -3347,11 +3347,11 @@
     "爱迪特": {
       "code": "sz301580",
       "name": "爱迪特",
-      "price": 40.34,
-      "change_percent": 1.38,
-      "chg_5d": 4.92,
-      "chg_20d": 1.51,
-      "chg_ytd": -46.78,
+      "price": 39.77,
+      "change_percent": -1.41,
+      "chg_5d": 5.72,
+      "chg_20d": 2.47,
+      "chg_ytd": -53.51,
       "market_name": "创业板",
       "researchers": [
         "终身黑白"
@@ -3361,11 +3361,11 @@
     "海尔智家": {
       "code": "sh600690",
       "name": "海尔智家",
-      "price": 23.25,
-      "change_percent": 0.0,
-      "chg_5d": 1.17,
-      "chg_20d": 6.16,
-      "chg_ytd": 24.8,
+      "price": 23.45,
+      "change_percent": 0.86,
+      "chg_5d": 0.9,
+      "chg_20d": 7.18,
+      "chg_ytd": 22.14,
       "market_name": "上海主板",
       "researchers": [
         "终身黑白"
@@ -3375,11 +3375,11 @@
     "润贝航科": {
       "code": "sz001316",
       "name": "润贝航科",
-      "price": 24.11,
-      "change_percent": 1.3,
-      "chg_5d": -5.45,
-      "chg_20d": -4.97,
-      "chg_ytd": -34.25,
+      "price": 24.12,
+      "change_percent": 0.04,
+      "chg_5d": -3.83,
+      "chg_20d": -5.41,
+      "chg_ytd": -32.72,
       "market_name": "深圳主板",
       "researchers": [
         "终身黑白"
@@ -3389,11 +3389,11 @@
     "万科A": {
       "code": "sz000002",
       "name": "万  科Ａ",
-      "price": 2.45,
-      "change_percent": -3.16,
-      "chg_5d": -17.23,
-      "chg_20d": -14.34,
-      "chg_ytd": -18.87,
+      "price": 2.4,
+      "change_percent": -2.04,
+      "chg_5d": -17.53,
+      "chg_20d": -23.81,
+      "chg_ytd": -22.58,
       "market_name": "深圳主板",
       "researchers": [
         "终身黑白"
@@ -3403,11 +3403,11 @@
     "赛力斯": {
       "code": "sh601127",
       "name": "赛力斯",
-      "price": 37.56,
-      "change_percent": -1.78,
-      "chg_5d": -10.87,
-      "chg_20d": -9.69,
-      "chg_ytd": -41.58,
+      "price": 37.35,
+      "change_percent": -0.56,
+      "chg_5d": -8.64,
+      "chg_20d": -9.43,
+      "chg_ytd": -42.21,
       "market_name": "上海主板",
       "researchers": [
         "郭小松驾道"
@@ -3417,11 +3417,11 @@
     "比亚迪": {
       "code": "sz002594",
       "name": "比亚迪",
-      "price": 73.35,
-      "change_percent": -1.81,
-      "chg_5d": -2.43,
-      "chg_20d": -3.46,
-      "chg_ytd": -15.34,
+      "price": 74.01,
+      "change_percent": 0.9,
+      "chg_5d": -0.87,
+      "chg_20d": -3.66,
+      "chg_ytd": -14.49,
       "market_name": "深圳主板",
       "researchers": [
         "郭小松驾道"
@@ -3431,11 +3431,11 @@
     "蔚来": {
       "code": "hk09866",
       "name": "蔚来-SW",
-      "price": 20.1,
-      "change_percent": -3.46,
-      "chg_5d": 1.46,
-      "chg_20d": -10.43,
-      "chg_ytd": -50.17,
+      "price": 19.99,
+      "change_percent": -0.55,
+      "chg_5d": -8.22,
+      "chg_20d": -10.44,
+      "chg_ytd": -49.16,
       "market_name": "港股",
       "researchers": [
         "郭小松驾道"
@@ -3445,11 +3445,11 @@
     "淮北矿业": {
       "code": "sh600985",
       "name": "淮北矿业",
-      "price": 13.99,
-      "change_percent": 1.23,
-      "chg_5d": -3.05,
-      "chg_20d": 0.58,
-      "chg_ytd": -5.09,
+      "price": 13.51,
+      "change_percent": -3.43,
+      "chg_5d": -4.59,
+      "chg_20d": -4.72,
+      "chg_ytd": -13.84,
       "market_name": "上海主板",
       "researchers": [
         "快乐赌狗"
@@ -3460,10 +3460,10 @@
       "code": "hk01024",
       "name": "快手-W",
       "price": 22.12,
-      "change_percent": -4.66,
-      "chg_5d": 3.75,
-      "chg_20d": 5.53,
-      "chg_ytd": -48.82,
+      "change_percent": 0.0,
+      "chg_5d": -7.68,
+      "chg_20d": 5.74,
+      "chg_ytd": -48.27,
       "market_name": "港股",
       "researchers": [
         "王禹James"
@@ -3473,11 +3473,11 @@
     "MINIMAX-W": {
       "code": "hk00100",
       "name": "MINIMAX-W",
-      "price": 230.0,
-      "change_percent": -11.13,
-      "chg_5d": 5.12,
-      "chg_20d": 108.9,
-      "chg_ytd": -54.41,
+      "price": 227.4,
+      "change_percent": -1.13,
+      "chg_5d": -8.16,
+      "chg_20d": 99.12,
+      "chg_ytd": -54.34,
       "market_name": "港股",
       "researchers": [
         "王禹James"
